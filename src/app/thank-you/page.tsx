@@ -5,7 +5,7 @@ import { createPageMetadata } from '@/lib/seo';
 
 export const metadata = createPageMetadata({
   title: 'Thank You',
-  description: 'Thank you for contacting Aaramv.',
+  description: 'Thank you for contacting Aaramv Reality.',
   path: '/thank-you',
   noIndex: true,
 });
@@ -19,8 +19,8 @@ export default function ThankYouPage() {
         </div>
         <h1 className="mt-6 font-display text-5xl font-semibold text-estate-ink">Thank you</h1>
         <p className="mx-auto mt-4 max-w-xl text-base leading-8 text-estate-slate">
-          Your request has been received in the user journey. Lead persistence will be connected in
-          the MongoDB and lead-generation phases.
+          Your request has been received. An Aaramv Reality advisor can use your property context to follow
+          up with a sharper shortlist, pricing note, or site visit plan.
         </p>
         <div className="mt-8 flex justify-center gap-3">
           <ButtonLink href="/listings" variant="primary">

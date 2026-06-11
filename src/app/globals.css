@@ -5,9 +5,9 @@
 :root {
   color-scheme: light;
   --surface-noise:
-    radial-gradient(circle at 16% 12%, rgba(214, 179, 106, 0.16), transparent 26%),
-    radial-gradient(circle at 84% 4%, rgba(139, 155, 127, 0.14), transparent 24%),
-    linear-gradient(180deg, #fbfaf7 0%, #f4f1ec 100%);
+    radial-gradient(circle at 12% 8%, rgba(217, 244, 255, 0.68), transparent 25%),
+    radial-gradient(circle at 84% 5%, rgba(255, 225, 210, 0.58), transparent 23%),
+    linear-gradient(180deg, #fcfff9 0%, #eaf8f4 100%);
 }
 
 html {
@@ -19,10 +19,17 @@ body {
   min-height: 100vh;
   margin: 0;
   overflow-x: hidden;
+  padding-bottom: 4.75rem;
   background: var(--surface-noise);
-  color: #08111f;
+  color: #06233a;
   font-family: var(--font-body), sans-serif;
   text-rendering: geometricPrecision;
+}
+
+@media (min-width: 1024px) {
+  body {
+    padding-bottom: 0;
+  }
 }
 
 * {
@@ -35,8 +42,8 @@ a {
 }
 
 ::selection {
-  background: rgba(214, 179, 106, 0.42);
-  color: #08111f;
+  background: rgba(247, 199, 95, 0.42);
+  color: #06233a;
 }
 
 .glass-panel {
@@ -44,4 +51,174 @@ a {
   background: rgba(255, 255, 255, 0.12);
   box-shadow: 0 24px 80px rgba(8, 17, 31, 0.18);
   backdrop-filter: blur(18px);
+}
+
+.brand-rule {
+  position: relative;
+}
+
+.brand-rule::after {
+  background: linear-gradient(90deg, rgba(21, 154, 156, 0), rgba(255, 138, 91, 0.86), rgba(247, 199, 95, 0));
+  content: '';
+  display: block;
+  height: 1px;
+  margin-top: 0.65rem;
+  width: 5rem;
+}
+
+@keyframes story-draw {
+  0% {
+    opacity: 0;
+    stroke-dashoffset: 1;
+  }
+  8% {
+    opacity: 1;
+  }
+  54% {
+    opacity: 1;
+    stroke-dashoffset: 0;
+  }
+  72% {
+    opacity: 1;
+    stroke-dashoffset: 0;
+  }
+  100% {
+    opacity: 0;
+    stroke-dashoffset: -1;
+  }
+}
+
+@keyframes map-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes map-route {
+  to {
+    stroke-dashoffset: -180;
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    opacity: 0.55;
+    transform: translate(-50%, -50%) scale(0.72);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.75);
+  }
+}
+
+@keyframes footer-aurora {
+  0%,
+  100% {
+    transform: translate3d(-4%, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(5%, -5%, 0) scale(1.08);
+  }
+}
+
+.map-marker-float {
+  animation: map-float 4.5s ease-in-out infinite;
+}
+
+.map-marker-ring {
+  animation: pulse-ring 2.4s ease-out infinite;
+}
+
+.footer-aurora {
+  animation: footer-aurora 12s ease-in-out infinite;
+}
+
+.story-draw-path {
+  animation: story-draw 7.5s ease-in-out infinite;
+  fill: none;
+  stroke: currentColor;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 5.5;
+}
+
+.map-area-label {
+  fill: rgba(6, 35, 58, 0.3);
+  font-family: var(--font-body), sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.map-area-label-strong {
+  fill: rgba(6, 35, 58, 0.44);
+  font-size: 21px;
+}
+
+.map-expressway-casing,
+.map-arterial-casing {
+  fill: none;
+  stroke: rgba(116, 135, 123, 0.2);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.map-expressway-casing {
+  stroke-width: 20;
+}
+
+.map-arterial-casing {
+  stroke-width: 14;
+}
+
+.map-expressway,
+.map-arterial,
+.map-minor-road {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.map-expressway {
+  stroke: rgba(255, 255, 255, 0.96);
+  stroke-width: 12;
+}
+
+.map-arterial {
+  stroke: rgba(255, 255, 255, 0.9);
+  stroke-width: 8;
+}
+
+.map-minor-road {
+  opacity: 0.72;
+  stroke: rgba(255, 255, 255, 0.78);
+  stroke-width: 4;
+}
+
+.map-route-active {
+  animation: map-route 7s linear infinite;
+  fill: none;
+  stroke: #159a9c;
+  stroke-dasharray: 16 18;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 4;
+}
+
+.map-route-dot {
+  fill: #159a9c;
+  opacity: 0.82;
+}
+
+@media (max-width: 640px) {
+  .mobile-tight {
+    padding-block: 2.25rem;
+  }
 }

@@ -409,7 +409,7 @@ export function ListingsExplorer({ properties, initialFilters }: ListingsExplore
         {recommendedProperties.length > 0 ? (
           <div className="mt-10 rounded-[1.5rem] border border-estate-ink/10 bg-estate-ink p-5 text-white">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-estate-gold">Recommended next</p>
-            <h2 className="mt-2 font-display text-3xl font-semibold">Properties close to your search intent</h2>
+            <h2 className="mt-2 font-display text-3xl font-semibold">Similar to your search</h2>
             <div className="mt-6 grid gap-5 md:grid-cols-3">
               {recommendedProperties.map((property) => (
                 <PropertyCard key={property.slug} property={property} />

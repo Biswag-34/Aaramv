@@ -1,0 +1,4137 @@
+[
+  {
+    "schemaVersion": "2026-06-11.project.v1",
+    "sourceId": "1",
+    "slug": "nikoo-garden-estate",
+    "title": "Nikoo Garden Estate",
+    "developerName": "Bhartiya City / Bhartiya Group",
+    "category": "Apartment",
+    "listingType": "new-launch",
+    "propertyType": "apartment",
+    "city": "Bengaluru",
+    "locality": "Sadahalli, Devanahalli",
+    "microMarket": "Devanahalli / Sadahalli / Airport Road",
+    "address": "Navarathna Agrahara Rd, Bengaluru, Karnataka 562110",
+    "sourceUrl": "https://www.homznspace.com/nikoo-garden-estate-apartments-in-devanahalli-bangalore/",
+    "pageDate": "June 8, 2026",
+    "lastUpdated": "10-Jun-2026",
+    "views": 13198,
+    "commentCountShown": 1,
+    "projectStatus": "active",
+    "displayStatus": "Dec 2030 onwards",
+    "verified": true,
+    "featured": true,
+    "premium": true,
+    "reraNumber": "",
+    "reraApproved": false,
+    "configuration": "1, 2, 2.5, 3, 3.5, 4 BHK",
+    "unitSizeRange": "793 to 2586 sq.ft",
+    "areaSqft": 793,
+    "minAreaSqft": 793,
+    "maxAreaSqft": 2586,
+    "bedrooms": 4,
+    "price": 9700000,
+    "minPrice": 9700000,
+    "maxPrice": 28600000,
+    "priceLabel": "Rs. 97 Lacs onwards",
+    "priceRangeSummary": "Rs. 97 Lacs to Rs. 2.95 Cr onwards across 1 to 4 BHK and 3 Loft variants.",
+    "possessionStatus": "Dec 2030 onwards",
+    "furnishing": "Unfurnished",
+    "status": "Dec 2030 onwards",
+    "landArea": "29 Acres",
+    "unitCount": "1850 Units",
+    "towerCount": "10 Towers",
+    "floorStructure": "2B + G + 22 Floors",
+    "openSpace": "Large open spaces, landscaped gardens; page highlights 29-acre scale.",
+    "clubhouse": "80,000 sq.ft clubhouse",
+    "costComponents": "Basic price, car parking, legal, clubhouse incl. maintenance, BWSSB/BESCOM, basic PLC, GST.",
+    "extras": "Higher floor rise, stamp duty and registration charges extra.",
+    "rating": 4.1,
+    "reviewCount": 27,
+    "description": "Gym, clubhouse, pool, indoor games, health center, jogging/cycling track, sports courts, amphitheatre, gardens, kids area/creche, retail, banquet, pet park, co-working, cafe/dining.",
+    "shortDescription": "Close to airport, Prestige Tech Cloud, Bellary Road, Devanahalli SEZ, KIADB, Yelahanka and Hebbal; large campus and Bhartiya City brand.",
+    "image": "https://www.homznspace.com/wp-content/uploads/2025/08/Main-Elevation-Nikoo-Garden-Estate.jpg",
+    "heroImage": "https://www.homznspace.com/wp-content/uploads/2025/08/Main-Elevation-Nikoo-Garden-Estate.jpg",
+    "gallery": [
+      "https://www.homznspace.com/wp-content/uploads/2025/08/Main-Elevation-Nikoo-Garden-Estate.jpg"
+    ],
+    "masterPlanImage": "",
+    "amenities": [
+      "Gymnasium",
+      "80,000 sq.ft Clubhouse",
+      "Swimming Pool",
+      "Indoor Games Zone",
+      "Health Center",
+      "Jogging/Cycling Track",
+      "Multiple Sports Courts",
+      "Amphitheatre/Activity Area",
+      "Landscaped Gardens",
+      "Kids Play Area/Creche",
+      "Retail Spaces",
+      "Banquet Hall",
+      "Pet Park",
+      "Co-working Spaces",
+      "Cafe & Dining"
+    ],
+    "amenitiesSummary": "Gym, clubhouse, pool, indoor games, health center, jogging/cycling track, sports courts, amphitheatre, gardens, kids area/creche, retail, banquet, pet park, co-working, cafe/dining.",
+    "nearbyLandmarks": [
+      "Close to airport, Prestige Tech Cloud, Bellary Road, Devanahalli SEZ, KIADB, Yelahanka",
+      "Hebbal",
+      "large campus",
+      "Bhartiya City brand"
+    ],
+    "investmentHighlights": [
+      "Close to airport, Prestige Tech Cloud, Bellary Road, Devanahalli SEZ, KIADB, Yelahanka",
+      "Hebbal",
+      "large campus",
+      "Bhartiya City brand"
+    ],
+    "expertPositives": "Close to airport, Prestige Tech Cloud, Bellary Road, Devanahalli SEZ, KIADB, Yelahanka and Hebbal; large campus and Bhartiya City brand.",
+    "expertConcerns": "Traffic bottlenecks mentioned at Hebbal, Yelahanka, Jakkur and Manyata; civic amenities still developing.",
+    "builderSnapshot": "Bhartiya Group has real estate activity via Bhartiya City; page mentions leather apparel/export background and entry into real estate since 2006.",
+    "builderTrackRecord": {
+      "ongoing": "",
+      "upcoming": "",
+      "completed": ""
+    },
+    "notesConflicts": "No direct master-plan/PDF URL was exposed in parsed content.",
+    "unitVariants": [
+      {
+        "type": "1 BHK",
+        "sizeSqft": "793",
+        "priceLabel": "Rs. 97 Lacs to Rs. 1.00 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 793,
+        "maxAreaSqft": 793,
+        "price": 9700000
+      },
+      {
+        "type": "2 BHK",
+        "sizeSqft": "1126 to 1176",
+        "priceLabel": "Rs. 1.34-1.44 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1126,
+        "maxAreaSqft": 1176,
+        "price": 13400000
+      },
+      {
+        "type": "2.5 BHK",
+        "sizeSqft": "1346 to 1395",
+        "priceLabel": "Rs. 1.57-1.69 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1346,
+        "maxAreaSqft": 1395,
+        "price": 15700000
+      },
+      {
+        "type": "3 BHK",
+        "sizeSqft": "1743 to 1842",
+        "priceLabel": "Rs. 1.91-2.09 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1743,
+        "maxAreaSqft": 1842,
+        "price": 19100000
+      },
+      {
+        "type": "3.5 BHK",
+        "sizeSqft": "2045 to 2052",
+        "priceLabel": "Rs. 2.28-2.34 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2045,
+        "maxAreaSqft": 2052,
+        "price": 22799999
+      },
+      {
+        "type": "3 Loft",
+        "sizeSqft": "2207",
+        "priceLabel": "Rs. 2.54-2.63 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2207,
+        "maxAreaSqft": 2207,
+        "price": 25400000
+      },
+      {
+        "type": "4 BHK",
+        "sizeSqft": "2586",
+        "priceLabel": "Rs. 2.86-2.95 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2586,
+        "maxAreaSqft": 2586,
+        "price": 28600000
+      }
+    ],
+    "specifications": [
+      {
+        "section": "Structure",
+        "description": "RCC framed earthquake-resistant structure; cement blocks for walls where applicable."
+      },
+      {
+        "section": "Flooring",
+        "description": "Vitrified tiles in foyer, living, kitchen, dining, corridors, decks and bedrooms; anti-skid ceramic in toilets, balcony and utility."
+      },
+      {
+        "section": "Doors",
+        "description": "Main/internal flush doors with pre-engineered frames; external UPVC frames and sliding shutters."
+      },
+      {
+        "section": "Plumbing & Sanitary",
+        "description": "Premium CP fittings/sanitaryware from Jaquar, Hindware, Parryware or equivalent; rainwater harvesting drain pipes."
+      },
+      {
+        "section": "Security",
+        "description": "Passenger/service lifts, round-the-clock security with intercom, CCTV at vantage points."
+      },
+      {
+        "section": "Electrical",
+        "description": "3-phase BESCOM supply, modular switches, copper concealed wiring; 100% power backup for elevators, common areas and pumps."
+      }
+    ],
+    "contentSections": [
+      {
+        "section": "More About / Positioning",
+        "summary": "Gym, clubhouse, pool, indoor games, health center, jogging/cycling track, sports courts, amphitheatre, gardens, kids area/creche, retail, banquet, pet park, co-working, cafe/dining.",
+        "sourceUrl": "https://www.homznspace.com/nikoo-garden-estate-apartments-in-devanahalli-bangalore/"
+      },
+      {
+        "section": "Location Highlights",
+        "summary": "Close to airport, Prestige Tech Cloud, Bellary Road, Devanahalli SEZ, KIADB, Yelahanka and Hebbal; large campus and Bhartiya City brand.",
+        "sourceUrl": "https://www.homznspace.com/nikoo-garden-estate-apartments-in-devanahalli-bangalore/"
+      },
+      {
+        "section": "Concerns / Cautions",
+        "summary": "Traffic bottlenecks mentioned at Hebbal, Yelahanka, Jakkur and Manyata; civic amenities still developing.",
+        "sourceUrl": "https://www.homznspace.com/nikoo-garden-estate-apartments-in-devanahalli-bangalore/"
+      },
+      {
+        "section": "Builder Snapshot",
+        "summary": "Bhartiya Group has real estate activity via Bhartiya City; page mentions leather apparel/export background and entry into real estate since 2006.",
+        "sourceUrl": "https://www.homznspace.com/nikoo-garden-estate-apartments-in-devanahalli-bangalore/"
+      },
+      {
+        "section": "Notes / Data Conflicts",
+        "summary": "No direct master-plan/PDF URL was exposed in parsed content.",
+        "sourceUrl": "https://www.homznspace.com/nikoo-garden-estate-apartments-in-devanahalli-bangalore/"
+      }
+    ],
+    "assets": [
+      {
+        "type": "Main project image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2025/08/Main-Elevation-Nikoo-Garden-Estate.jpg",
+        "note": "https://www.homznspace.com/nikoo-garden-estate-apartments-in-devanahalli-bangalore/"
+      },
+      {
+        "type": "Master plan image",
+        "url": "",
+        "note": "No direct image URL exposed in parsed page content"
+      },
+      {
+        "type": "Source page / photos / maps",
+        "url": "https://www.homznspace.com/nikoo-garden-estate-apartments-in-devanahalli-bangalore/",
+        "note": "https://www.homznspace.com/nikoo-garden-estate-apartments-in-devanahalli-bangalore/"
+      }
+    ],
+    "pdfDocuments": [
+      {
+        "Project Name": "Nikoo Garden Estate",
+        "Document Type": "Brochure / PDF",
+        "Direct URL Found": "",
+        "Status / Note": "No explicit .pdf link exposed in the parsed page content inspected; page title mentions brochure/floor plan but direct PDFs appear lead-gated or not visible.",
+        "Source Page": "https://www.homznspace.com/nikoo-garden-estate-apartments-in-devanahalli-bangalore/"
+      },
+      {
+        "Project Name": "Nikoo Garden Estate",
+        "Document Type": "Floor Plan / Master Plan",
+        "Direct URL Found": "",
+        "Status / Note": "Direct master-plan image captured where exposed; PDF not found.",
+        "Source Page": "https://www.homznspace.com/nikoo-garden-estate-apartments-in-devanahalli-bangalore/"
+      }
+    ],
+    "localBrochure": {
+      "fileName": "",
+      "relativePath": "",
+      "pages": 0,
+      "extractStatus": "not-provided",
+      "textSample": "",
+      "highlights": []
+    },
+    "sourceIndex": {
+      "No": "1",
+      "Project Name": "Nikoo Garden Estate",
+      "Source URL": "https://www.homznspace.com/nikoo-garden-estate-apartments-in-devanahalli-bangalore/",
+      "Page Date": "June 8, 2026",
+      "Last Updated": "10-Jun-2026",
+      "Main Image URL": "https://www.homznspace.com/wp-content/uploads/2025/08/Main-Elevation-Nikoo-Garden-Estate.jpg",
+      "Master Plan Image URL": ""
+    },
+    "tags": [
+      "4 bhk",
+      "airport road",
+      "apartment",
+      "devanahalli",
+      "sadahalli"
+    ],
+    "heroTagline": "1, 2, 2.5, 3, 3.5, 4 BHK in Sadahalli, Devanahalli by Bhartiya City / Bhartiya Group.",
+    "cpVerdict": "Close to airport, Prestige Tech Cloud, Bellary Road, Devanahalli SEZ, KIADB, Yelahanka and Hebbal; large campus and Bhartiya City brand.",
+    "idealFor": [
+      "1, 2, 2.5, 3, 3.5, 4 BHK",
+      "Devanahalli / Sadahalli / Airport Road",
+      "Apartment"
+    ],
+    "specialPros": [
+      {
+        "title": "Location fit",
+        "description": "Close to airport, Prestige Tech Cloud, Bellary Road, Devanahalli SEZ, KIADB, Yelahanka and Hebbal; large campus and Bhartiya City brand.",
+        "proof": "Navarathna Agrahara Rd, Bengaluru, Karnataka 562110"
+      },
+      {
+        "title": "Project scale",
+        "description": "29 Acres with 1850 Units and 10 Towers.",
+        "proof": "Workbook Projects_Master"
+      },
+      {
+        "title": "Amenity depth",
+        "description": "Gym, clubhouse, pool, indoor games, health center, jogging/cycling track, sports courts, amphitheatre, gardens, kids area/creche, retail, banquet, pet park, co-working, cafe/dining.",
+        "proof": "15 amenities extracted"
+      }
+    ],
+    "locationInsights": [
+      {
+        "label": "Micro-market",
+        "value": "Devanahalli / Sadahalli / Airport Road",
+        "note": "Compare commute, civic maturity, and competing supply before visit."
+      },
+      {
+        "label": "Address",
+        "value": "Sadahalli, Devanahalli",
+        "note": "Navarathna Agrahara Rd, Bengaluru, Karnataka 562110"
+      },
+      {
+        "label": "Concern to check",
+        "value": "Traffic / civic checks",
+        "note": "Traffic bottlenecks mentioned at Hebbal, Yelahanka, Jakkur and Manyata; civic amenities still developing."
+      }
+    ],
+    "marketInsights": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 97 Lacs onwards",
+        "note": "Rs. 97 Lacs to Rs. 2.95 Cr onwards across 1 to 4 BHK and 3 Loft variants."
+      },
+      {
+        "label": "Possession",
+        "value": "Dec 2030 onwards",
+        "note": "Verify phase-wise timeline and agreement terms."
+      },
+      {
+        "label": "RERA",
+        "value": "Verify with advisor",
+        "note": "Check phase-wise RERA details before booking."
+      }
+    ],
+    "floorPlans": [
+      {
+        "title": "1 BHK",
+        "configuration": "1 BHK",
+        "areaSqft": 793,
+        "brochureUrl": ""
+      },
+      {
+        "title": "2 BHK",
+        "configuration": "2 BHK",
+        "areaSqft": 1126,
+        "brochureUrl": ""
+      },
+      {
+        "title": "2.5 BHK",
+        "configuration": "2.5 BHK",
+        "areaSqft": 1346,
+        "brochureUrl": ""
+      },
+      {
+        "title": "3 BHK",
+        "configuration": "3 BHK",
+        "areaSqft": 1743,
+        "brochureUrl": ""
+      },
+      {
+        "title": "3.5 BHK",
+        "configuration": "3.5 BHK",
+        "areaSqft": 2045,
+        "brochureUrl": ""
+      },
+      {
+        "title": "3 Loft",
+        "configuration": "3 Loft",
+        "areaSqft": 2207,
+        "brochureUrl": ""
+      },
+      {
+        "title": "4 BHK",
+        "configuration": "4 BHK",
+        "areaSqft": 2586,
+        "brochureUrl": ""
+      }
+    ],
+    "paymentPlan": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 97 Lacs onwards",
+        "note": "Basic price, car parking, legal, clubhouse incl. maintenance, BWSSB/BESCOM, basic PLC, GST."
+      },
+      {
+        "label": "Extras",
+        "value": "As applicable",
+        "note": "Higher floor rise, stamp duty and registration charges extra."
+      },
+      {
+        "label": "Possession",
+        "value": "Dec 2030 onwards",
+        "note": "Verify phase and tower-specific handover date."
+      }
+    ],
+    "leadMagnets": [
+      {
+        "title": "Get current price sheet",
+        "description": "Receive latest availability and unit-wise pricing for Nikoo Garden Estate.",
+        "cta": "Send price sheet",
+        "type": "price-sheet"
+      },
+      {
+        "title": "Request brochure",
+        "description": "Get brochure/master-plan details and an advisor summary.",
+        "cta": "Send brochure",
+        "type": "brochure"
+      },
+      {
+        "title": "Plan a site visit",
+        "description": "Pick a visit window and questions to verify on-site.",
+        "cta": "Plan visit",
+        "type": "site-visit"
+      }
+    ],
+    "visitWindows": [
+      "Today evening",
+      "Tomorrow morning",
+      "Weekend guided visit"
+    ],
+    "priceHistoryNote": "Price and availability should be verified against current inventory, floor rise, phase, PLC, GST and registration charges.",
+    "searchText": "nikoo garden estate bhartiya city / bhartiya group sadahalli, devanahalli devanahalli / sadahalli / airport road 1, 2, 2.5, 3, 3.5, 4 bhk gym, clubhouse, pool, indoor games, health center, jogging/cycling track, sports courts, amphitheatre, gardens, kids area/creche, retail, banquet, pet park, co-working, cafe/dining. gymnasium 80,000 sq.ft clubhouse swimming pool indoor games zone health center jogging/cycling track multiple sports courts amphitheatre/activity area landscaped gardens kids play area/creche retail spaces banquet hall pet park co-working spaces cafe & dining 4 bhk airport road apartment devanahalli sadahalli"
+  },
+  {
+    "schemaVersion": "2026-06-11.project.v1",
+    "sourceId": "2",
+    "slug": "tvs-emerald-altura",
+    "title": "TVS Emerald Altura",
+    "developerName": "TVS Emerald",
+    "category": "Apartment",
+    "listingType": "new-launch",
+    "propertyType": "apartment",
+    "city": "Bengaluru",
+    "locality": "Sathanur, Thanisandra Road",
+    "microMarket": "Sathanur / Thanisandra / Bagalur Road",
+    "address": "SH 104, Srinivasa Nagar, Sathanur, Bengaluru, Karnataka 562149",
+    "sourceUrl": "https://www.homznspace.com/tvs-emerald-altura-sathanur-thanisandra-bangalore/",
+    "pageDate": "June 8, 2026",
+    "lastUpdated": "10-Jun-2026",
+    "views": 3536,
+    "commentCountShown": 1,
+    "projectStatus": "active",
+    "displayStatus": "2033 onwards; RERA all phases",
+    "verified": true,
+    "featured": true,
+    "premium": true,
+    "reraNumber": "PRM/KA/RERA/1251/309/PR/040426/008572",
+    "reraApproved": true,
+    "configuration": "2, 3 BHK",
+    "unitSizeRange": "1131 to 2133 sq.ft",
+    "areaSqft": 1131,
+    "minAreaSqft": 1131,
+    "maxAreaSqft": 2133,
+    "bedrooms": 3,
+    "price": 14000000,
+    "minPrice": 14000000,
+    "maxPrice": 26400000,
+    "priceLabel": "Rs. 1.40 Cr onwards",
+    "priceRangeSummary": "Rs. 1.40 Cr to Rs. 2.64 Cr onwards across 2 and 3 BHK variants.",
+    "possessionStatus": "2033 onwards; RERA all phases",
+    "furnishing": "Unfurnished",
+    "status": "2033 onwards; RERA all phases",
+    "landArea": "10.06 Acres",
+    "unitCount": "975 Units",
+    "towerCount": "12 Towers",
+    "floorStructure": "2B + G + 12 Floors",
+    "openSpace": "70%+ open spaces.",
+    "clubhouse": "2 clubhouses, 29,000 sq.ft total",
+    "costComponents": "Basic price, car parking, clubhouse, maintenance/corpus/legal/infrastructure charges.",
+    "extras": "Preferred location charges, franking, stamp duty and registration charges extra.",
+    "rating": 4.0,
+    "reviewCount": 2,
+    "description": "2 gyms, 2 clubhouses, 2 swimming pools, indoor games, co-working, jogging/skating track, sports courts, 2 sky cinemas, gardens, kids area/creche, spa/salon/health, 3 party halls, cafe/BBQ.",
+    "shortDescription": "Japandi-inspired design, 70% open, 30+ amenities, near REVA, Bagalur Road and airport corridor.",
+    "image": "https://www.homznspace.com/wp-content/uploads/2026/04/tvs-emerald-altura-sathanur-ph-homz-n-space.jpg",
+    "heroImage": "https://www.homznspace.com/wp-content/uploads/2026/04/tvs-emerald-altura-sathanur-ph-homz-n-space.jpg",
+    "gallery": [
+      "https://www.homznspace.com/wp-content/uploads/2026/04/tvs-emerald-altura-sathanur-ph-homz-n-space.jpg",
+      "https://www.homznspace.com/wp-content/uploads/2026/04/master-plan-tvs-emerald-altura-sathanur.jpg"
+    ],
+    "masterPlanImage": "https://www.homznspace.com/wp-content/uploads/2026/04/master-plan-tvs-emerald-altura-sathanur.jpg",
+    "amenities": [
+      "2 Gymnasiums",
+      "2 Clubhouses",
+      "2 Swimming Pools",
+      "Indoor Games Zone",
+      "Co-working Spaces",
+      "Jogging/Skating Track",
+      "Multiple Sports Courts",
+      "2 Sky Cinemas",
+      "Landscaped Gardens",
+      "Kids Play Area/Creche",
+      "Spa/Salon/Health Center",
+      "3 Multipurpose Party Halls",
+      "Cafe & BBQ"
+    ],
+    "amenitiesSummary": "2 gyms, 2 clubhouses, 2 swimming pools, indoor games, co-working, jogging/skating track, sports courts, 2 sky cinemas, gardens, kids area/creche, spa/salon/health, 3 party halls, cafe/BBQ.",
+    "nearbyLandmarks": [
+      "Japandi-inspired design, 70% open, 30+ amenities, near REVA, Bagalur Road",
+      "airport corridor"
+    ],
+    "investmentHighlights": [
+      "Japandi-inspired design, 70% open, 30+ amenities, near REVA, Bagalur Road",
+      "airport corridor"
+    ],
+    "expertPositives": "Japandi-inspired design, 70% open, 30+ amenities, near REVA, Bagalur Road and airport corridor.",
+    "expertConcerns": "Traffic bottlenecks to ORR, Hennur, Manyata, Hebbal and New BEL; civic amenities developing.",
+    "builderSnapshot": "TVS Emerald is described with a sustainability focus and BCA Singapore certification references.",
+    "builderTrackRecord": {
+      "ongoing": "4",
+      "upcoming": "1",
+      "completed": "2"
+    },
+    "notesConflicts": "",
+    "unitVariants": [
+      {
+        "type": "2 BHK Classic",
+        "sizeSqft": "1131",
+        "priceLabel": "Rs. 1.40 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1131,
+        "maxAreaSqft": 1131,
+        "price": 14000000
+      },
+      {
+        "type": "2 BHK Premium",
+        "sizeSqft": "1227",
+        "priceLabel": "Rs. 1.52 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1227,
+        "maxAreaSqft": 1227,
+        "price": 15200000
+      },
+      {
+        "type": "3 BHK Classic",
+        "sizeSqft": "1595",
+        "priceLabel": "Rs. 1.97 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1595,
+        "maxAreaSqft": 1595,
+        "price": 19700000
+      },
+      {
+        "type": "3 BHK Premium",
+        "sizeSqft": "1901",
+        "priceLabel": "Rs. 2.35 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1901,
+        "maxAreaSqft": 1901,
+        "price": 23500000
+      },
+      {
+        "type": "3 BHK Luxe",
+        "sizeSqft": "2133",
+        "priceLabel": "Rs. 2.64 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2133,
+        "maxAreaSqft": 2133,
+        "price": 26400000
+      }
+    ],
+    "specifications": [
+      {
+        "section": "Structure",
+        "description": "Towers with shear wall structure; clubhouse RCC framed with AAC/solid blocks."
+      },
+      {
+        "section": "Flooring",
+        "description": "Vitrified tiles in living/dining/bedrooms; kitchen 600x600; bathrooms matt vitrified; balconies/utility anti-skid ceramic."
+      },
+      {
+        "section": "Doors & Windows",
+        "description": "7 ft teak main door frame, pre-hung flush veneer; internal ABS/pre-engineered pre-hung laminated doors; UPVC windows."
+      },
+      {
+        "section": "Plumbing",
+        "description": "Kohler or equivalent EWCs/CP fittings; granite counter/basins; rainwater harvesting drain pipes."
+      },
+      {
+        "section": "Security",
+        "description": "Passenger/service lifts, round-the-clock security with intercom, CCTV."
+      },
+      {
+        "section": "Electrical",
+        "description": "BESCOM grid, concealed wiring, modular switches, 100% common backup and provisional unit backup."
+      }
+    ],
+    "contentSections": [
+      {
+        "section": "More About / Positioning",
+        "summary": "2 gyms, 2 clubhouses, 2 swimming pools, indoor games, co-working, jogging/skating track, sports courts, 2 sky cinemas, gardens, kids area/creche, spa/salon/health, 3 party halls, cafe/BBQ.",
+        "sourceUrl": "https://www.homznspace.com/tvs-emerald-altura-sathanur-thanisandra-bangalore/"
+      },
+      {
+        "section": "Location Highlights",
+        "summary": "Japandi-inspired design, 70% open, 30+ amenities, near REVA, Bagalur Road and airport corridor.",
+        "sourceUrl": "https://www.homznspace.com/tvs-emerald-altura-sathanur-thanisandra-bangalore/"
+      },
+      {
+        "section": "Concerns / Cautions",
+        "summary": "Traffic bottlenecks to ORR, Hennur, Manyata, Hebbal and New BEL; civic amenities developing.",
+        "sourceUrl": "https://www.homznspace.com/tvs-emerald-altura-sathanur-thanisandra-bangalore/"
+      },
+      {
+        "section": "Builder Snapshot",
+        "summary": "TVS Emerald is described with a sustainability focus and BCA Singapore certification references.",
+        "sourceUrl": "https://www.homznspace.com/tvs-emerald-altura-sathanur-thanisandra-bangalore/"
+      },
+      {
+        "section": "Notes / Data Conflicts",
+        "summary": "",
+        "sourceUrl": "https://www.homznspace.com/tvs-emerald-altura-sathanur-thanisandra-bangalore/"
+      }
+    ],
+    "assets": [
+      {
+        "type": "Main project image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2026/04/tvs-emerald-altura-sathanur-ph-homz-n-space.jpg",
+        "note": "https://www.homznspace.com/tvs-emerald-altura-sathanur-thanisandra-bangalore/"
+      },
+      {
+        "type": "Master plan image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2026/04/master-plan-tvs-emerald-altura-sathanur.jpg",
+        "note": "https://www.homznspace.com/tvs-emerald-altura-sathanur-thanisandra-bangalore/"
+      },
+      {
+        "type": "Source page / photos / maps",
+        "url": "https://www.homznspace.com/tvs-emerald-altura-sathanur-thanisandra-bangalore/",
+        "note": "https://www.homznspace.com/tvs-emerald-altura-sathanur-thanisandra-bangalore/"
+      }
+    ],
+    "pdfDocuments": [
+      {
+        "Project Name": "TVS Emerald Altura",
+        "Document Type": "Brochure / PDF",
+        "Direct URL Found": "",
+        "Status / Note": "No explicit .pdf link exposed in the parsed page content inspected; page title mentions brochure/floor plan but direct PDFs appear lead-gated or not visible.",
+        "Source Page": "https://www.homznspace.com/tvs-emerald-altura-sathanur-thanisandra-bangalore/"
+      },
+      {
+        "Project Name": "TVS Emerald Altura",
+        "Document Type": "Floor Plan / Master Plan",
+        "Direct URL Found": "https://www.homznspace.com/wp-content/uploads/2026/04/master-plan-tvs-emerald-altura-sathanur.jpg",
+        "Status / Note": "Direct master-plan image captured where exposed; PDF not found.",
+        "Source Page": "https://www.homznspace.com/tvs-emerald-altura-sathanur-thanisandra-bangalore/"
+      }
+    ],
+    "localBrochure": {
+      "fileName": "TVS_Altura_Digital_Brochure_AW_uday_170426.pdf",
+      "relativePath": "additional data/TVS_Altura_Digital_Brochure_AW_uday_170426.pdf",
+      "pages": 41,
+      "extractStatus": "text-extracted",
+      "textSample": "www.rera.karnataka.gov.in PRM/KA/RERA/1251/309/PR/040426/008572 An illustrious life. An illustrious life is not an upgrade. It is alignment. There comes a moment when success is no longer about proving anything. It is about recognising what you have built - the discipline, the ambition, the distance travelled. The next phase is not louder. It is more considered. More reflective of who you have become. Altura is that natural evolution. A world shaped not around aspiration, but around self-worth. Where space feels intentional. Where calm feels earned. Where every detail acknowledges the life you have already built. The evolution that leads to Altura. Let's take a stroll into the illustrious life. Artist's Impression Master layout plan. 1) Entrance 2) Sculpture 3) Jogging track 4) Man-made water body 5) Children's play area 6) Senior alcove 7) Pickleball court 8) Party lawn 9) BBQ space 10) Floor games 11) Skating rink 12) Transformer 13) Temple 14) Civic amenity 15) Park and open spaces CH 1) Clubhouse 1 CH 2) Clubhouse 2 T1 to T12) Towers 1 to 12 curated amenities. bed residences. Offering finishes. Residences with total. Two clubhouses of residences. Total towers. Total land area. ",
+      "highlights": [
+        "www.rera.karnataka.gov.in PRM/KA/RERA/1251/309/PR/040426/008572 An illustrious life.",
+        "1) Entrance 2) Sculpture 3) Jogging track 4) Man-made water body 5) Children's play area 6) Senior alcove 7) Pickleball court 8) Party lawn 9) BBQ space 10) Floor games 11) Skating rink 12) Transformer 13) Temple 14) Civic amenity 15) Park and open spaces CH 1",
+        "On Location The Grand Entrance Serene Landscapes Outdoor Amenities Clubhouse Amenities Your Space Specifications Legacy Overview.",
+        "Location Actual image Where the city works for you.",
+        "Leading workplaces, established schools, trusted healthcare and everyday retail are within reach.",
+        "Airport Majestic Vidhan Soudha Outer Ring Road Mysore Road TVS Emerald L&T Tech Park Hebbal Flyover Manyata Tech Park Bagalur Cross Metro Station Bettahalasuru Metro Station Apex Multi Speciality Hospital Manipal Hospital Leela Palace Cloudnine Hospital Ryan I"
+      ]
+    },
+    "sourceIndex": {
+      "No": "2",
+      "Project Name": "TVS Emerald Altura",
+      "Source URL": "https://www.homznspace.com/tvs-emerald-altura-sathanur-thanisandra-bangalore/",
+      "Page Date": "June 8, 2026",
+      "Last Updated": "10-Jun-2026",
+      "Main Image URL": "https://www.homznspace.com/wp-content/uploads/2026/04/tvs-emerald-altura-sathanur-ph-homz-n-space.jpg",
+      "Master Plan Image URL": "https://www.homznspace.com/wp-content/uploads/2026/04/master-plan-tvs-emerald-altura-sathanur.jpg"
+    },
+    "tags": [
+      "3 bhk",
+      "apartment",
+      "bagalur road",
+      "sathanur",
+      "thanisandra"
+    ],
+    "heroTagline": "2, 3 BHK in Sathanur, Thanisandra Road by TVS Emerald.",
+    "cpVerdict": "Japandi-inspired design, 70% open, 30+ amenities, near REVA, Bagalur Road and airport corridor.",
+    "idealFor": [
+      "2, 3 BHK",
+      "Sathanur / Thanisandra / Bagalur Road",
+      "Apartment"
+    ],
+    "specialPros": [
+      {
+        "title": "Location fit",
+        "description": "Japandi-inspired design, 70% open, 30+ amenities, near REVA, Bagalur Road and airport corridor.",
+        "proof": "SH 104, Srinivasa Nagar, Sathanur, Bengaluru, Karnataka 562149"
+      },
+      {
+        "title": "Project scale",
+        "description": "10.06 Acres with 975 Units and 12 Towers.",
+        "proof": "Workbook Projects_Master"
+      },
+      {
+        "title": "Amenity depth",
+        "description": "2 gyms, 2 clubhouses, 2 swimming pools, indoor games, co-working, jogging/skating track, sports courts, 2 sky cinemas, gardens, kids area/creche, spa/salon/health, 3 party halls, cafe/BBQ.",
+        "proof": "13 amenities extracted"
+      }
+    ],
+    "locationInsights": [
+      {
+        "label": "Micro-market",
+        "value": "Sathanur / Thanisandra / Bagalur Road",
+        "note": "Compare commute, civic maturity, and competing supply before visit."
+      },
+      {
+        "label": "Address",
+        "value": "Sathanur, Thanisandra Road",
+        "note": "SH 104, Srinivasa Nagar, Sathanur, Bengaluru, Karnataka 562149"
+      },
+      {
+        "label": "Concern to check",
+        "value": "Traffic / civic checks",
+        "note": "Traffic bottlenecks to ORR, Hennur, Manyata, Hebbal and New BEL; civic amenities developing."
+      }
+    ],
+    "marketInsights": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 1.40 Cr onwards",
+        "note": "Rs. 1.40 Cr to Rs. 2.64 Cr onwards across 2 and 3 BHK variants."
+      },
+      {
+        "label": "Possession",
+        "value": "2033 onwards; RERA all phases",
+        "note": "Verify phase-wise timeline and agreement terms."
+      },
+      {
+        "label": "RERA",
+        "value": "PRM/KA/RERA/1251/309/PR/040426/008572",
+        "note": "Check phase-wise RERA details before booking."
+      }
+    ],
+    "floorPlans": [
+      {
+        "title": "2 BHK Classic",
+        "configuration": "2 BHK Classic",
+        "areaSqft": 1131,
+        "brochureUrl": "additional data/TVS_Altura_Digital_Brochure_AW_uday_170426.pdf"
+      },
+      {
+        "title": "2 BHK Premium",
+        "configuration": "2 BHK Premium",
+        "areaSqft": 1227,
+        "brochureUrl": "additional data/TVS_Altura_Digital_Brochure_AW_uday_170426.pdf"
+      },
+      {
+        "title": "3 BHK Classic",
+        "configuration": "3 BHK Classic",
+        "areaSqft": 1595,
+        "brochureUrl": "additional data/TVS_Altura_Digital_Brochure_AW_uday_170426.pdf"
+      },
+      {
+        "title": "3 BHK Premium",
+        "configuration": "3 BHK Premium",
+        "areaSqft": 1901,
+        "brochureUrl": "additional data/TVS_Altura_Digital_Brochure_AW_uday_170426.pdf"
+      },
+      {
+        "title": "3 BHK Luxe",
+        "configuration": "3 BHK Luxe",
+        "areaSqft": 2133,
+        "brochureUrl": "additional data/TVS_Altura_Digital_Brochure_AW_uday_170426.pdf"
+      }
+    ],
+    "paymentPlan": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 1.40 Cr onwards",
+        "note": "Basic price, car parking, clubhouse, maintenance/corpus/legal/infrastructure charges."
+      },
+      {
+        "label": "Extras",
+        "value": "As applicable",
+        "note": "Preferred location charges, franking, stamp duty and registration charges extra."
+      },
+      {
+        "label": "Possession",
+        "value": "2033 onwards; RERA all phases",
+        "note": "Verify phase and tower-specific handover date."
+      }
+    ],
+    "leadMagnets": [
+      {
+        "title": "Get current price sheet",
+        "description": "Receive latest availability and unit-wise pricing for TVS Emerald Altura.",
+        "cta": "Send price sheet",
+        "type": "price-sheet"
+      },
+      {
+        "title": "Request brochure",
+        "description": "Get brochure/master-plan details and an advisor summary.",
+        "cta": "Send brochure",
+        "type": "brochure"
+      },
+      {
+        "title": "Plan a site visit",
+        "description": "Pick a visit window and questions to verify on-site.",
+        "cta": "Plan visit",
+        "type": "site-visit"
+      }
+    ],
+    "visitWindows": [
+      "Today evening",
+      "Tomorrow morning",
+      "Weekend guided visit"
+    ],
+    "priceHistoryNote": "Price and availability should be verified against current inventory, floor rise, phase, PLC, GST and registration charges.",
+    "searchText": "tvs emerald altura tvs emerald sathanur, thanisandra road sathanur / thanisandra / bagalur road 2, 3 bhk 2 gyms, 2 clubhouses, 2 swimming pools, indoor games, co-working, jogging/skating track, sports courts, 2 sky cinemas, gardens, kids area/creche, spa/salon/health, 3 party halls, cafe/bbq. 2 gymnasiums 2 clubhouses 2 swimming pools indoor games zone co-working spaces jogging/skating track multiple sports courts 2 sky cinemas landscaped gardens kids play area/creche spa/salon/health center 3 multipurpose party halls cafe & bbq 3 bhk apartment bagalur road sathanur thanisandra"
+  },
+  {
+    "schemaVersion": "2026-06-11.project.v1",
+    "sourceId": "3",
+    "slug": "purva-northern-lights",
+    "title": "Purva Northern Lights",
+    "developerName": "Puravankara / KVN",
+    "category": "Apartment",
+    "listingType": "new-launch",
+    "propertyType": "apartment",
+    "city": "Bengaluru",
+    "locality": "KIADB Aerospace Park, Bagalur",
+    "microMarket": "Bagalur / KIADB Aerospace Park / North Bengaluru",
+    "address": "Gummanahalli, Bengaluru, Karnataka 562149",
+    "sourceUrl": "https://www.homznspace.com/purva-northern-lights-kiadb-aerospace-park-bangalore/",
+    "pageDate": "June 8, 2026",
+    "lastUpdated": "10-Jun-2026",
+    "views": 5096,
+    "commentCountShown": 1,
+    "projectStatus": "active",
+    "displayStatus": "Dec 2029 onwards",
+    "verified": true,
+    "featured": true,
+    "premium": true,
+    "reraNumber": "",
+    "reraApproved": false,
+    "configuration": "2, 3, 4 BHK",
+    "unitSizeRange": "1097 to 4131 sq.ft",
+    "areaSqft": 1097,
+    "minAreaSqft": 1097,
+    "maxAreaSqft": 4131,
+    "bedrooms": 4,
+    "price": 11800000,
+    "minPrice": 11800000,
+    "maxPrice": 46400000,
+    "priceLabel": "Rs. 1.18 Cr onwards",
+    "priceRangeSummary": "Approx. agreement prices from Rs. 1.18 Cr to Rs. 4.68 Cr across 2, 3 and 4 BHK duplex variants.",
+    "possessionStatus": "Dec 2029 onwards",
+    "furnishing": "Unfurnished",
+    "status": "Dec 2029 onwards",
+    "landArea": "24.5 Acres",
+    "unitCount": "2600+ Units",
+    "towerCount": "8 Towers",
+    "floorStructure": "2B + G + 30/31 Floors",
+    "openSpace": "80% open spaces.",
+    "clubhouse": "100,000 sq.ft clubhouse",
+    "costComponents": "Basic price, car parking and clubhouse charges.",
+    "extras": "PLC, GST, maintenance, BWSSB/BESCOM, franking, stamp duty and registration charges extra.",
+    "rating": 4.1,
+    "reviewCount": 9,
+    "description": "Gym/fitness, 100,000 sq.ft clubhouse, pool/lounge, indoor games, health center, jogging/cycling, sports courts, yoga/activity decks, gardens, kids area/creche, retail, amphitheatre/party area.",
+    "shortDescription": "Large 24.5-acre project with 80% open space, 50+ amenities, 100k sq.ft clubhouse, near KIADB Aerospace Park and airport corridor.",
+    "image": "https://www.homznspace.com/wp-content/uploads/2026/03/Main-Purva-Northern-Lights.jpg",
+    "heroImage": "https://www.homznspace.com/wp-content/uploads/2026/03/Main-Purva-Northern-Lights.jpg",
+    "gallery": [
+      "https://www.homznspace.com/wp-content/uploads/2026/03/Main-Purva-Northern-Lights.jpg",
+      "https://www.homznspace.com/wp-content/uploads/2026/03/Master-Plan-Purva-Northern-Lights.jpg"
+    ],
+    "masterPlanImage": "https://www.homznspace.com/wp-content/uploads/2026/03/Master-Plan-Purva-Northern-Lights.jpg",
+    "amenities": [
+      "Gym/Fitness Zone",
+      "100,000 sq.ft Clubhouse",
+      "Swimming Pool/Lounge",
+      "Indoor Games Zone",
+      "Health Center",
+      "Jogging/Cycling Track",
+      "Multiple Sports Courts",
+      "Activity/Yoga Deck",
+      "Landscaped Gardens",
+      "Kids Play Area/Creche",
+      "Retail Spaces",
+      "Amphitheatre/Party Area"
+    ],
+    "amenitiesSummary": "Gym/fitness, 100,000 sq.ft clubhouse, pool/lounge, indoor games, health center, jogging/cycling, sports courts, yoga/activity decks, gardens, kids area/creche, retail, amphitheatre/party area.",
+    "nearbyLandmarks": [
+      "Large 24.5-acre project with 80% open space, 50+ amenities, 100k sq.ft clubhouse, near KIADB Aerospace Park",
+      "airport corridor"
+    ],
+    "investmentHighlights": [
+      "Large 24.5-acre project with 80% open space, 50+ amenities, 100k sq.ft clubhouse, near KIADB Aerospace Park",
+      "airport corridor"
+    ],
+    "expertPositives": "Large 24.5-acre project with 80% open space, 50+ amenities, 100k sq.ft clubhouse, near KIADB Aerospace Park and airport corridor.",
+    "expertConcerns": "Traffic bottlenecks at Hebbal, Thanisandra and ORR; civic amenities still developing.",
+    "builderSnapshot": "Puravankara established in 1975; page lists national footprint and development pipeline.",
+    "builderTrackRecord": {
+      "ongoing": "11",
+      "upcoming": "3",
+      "completed": "37"
+    },
+    "notesConflicts": "",
+    "unitVariants": [
+      {
+        "type": "2BHK + 2T Comfort",
+        "sizeSqft": "1097",
+        "priceLabel": "Rs. 1.18-1.25 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 1097,
+        "maxAreaSqft": 1097,
+        "price": 11800000
+      },
+      {
+        "type": "2BHK + 2T Comfort",
+        "sizeSqft": "1104",
+        "priceLabel": "Rs. 1.20-1.28 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 1104,
+        "maxAreaSqft": 1104,
+        "price": 12000000
+      },
+      {
+        "type": "2BHK Grand",
+        "sizeSqft": "1275 to 1358",
+        "priceLabel": "Rs. 1.37-1.52 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 1275,
+        "maxAreaSqft": 1358,
+        "price": 13700000
+      },
+      {
+        "type": "2BHK + 2T Grand Corner",
+        "sizeSqft": "1327",
+        "priceLabel": "Rs. 1.43-1.52 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 1327,
+        "maxAreaSqft": 1327,
+        "price": 14300000
+      },
+      {
+        "type": "2BHK + 2T Grand Corner",
+        "sizeSqft": "1336 to 1408",
+        "priceLabel": "Rs. 1.38-1.54 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 1336,
+        "maxAreaSqft": 1408,
+        "price": 13799999
+      },
+      {
+        "type": "3BHK Grand",
+        "sizeSqft": "1685",
+        "priceLabel": "Rs. 1.76-1.88 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 1685,
+        "maxAreaSqft": 1685,
+        "price": 17600000
+      },
+      {
+        "type": "3BHK Grand Corner",
+        "sizeSqft": "1687",
+        "priceLabel": "Rs. 1.84-1.94 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 1687,
+        "maxAreaSqft": 1687,
+        "price": 18400000
+      },
+      {
+        "type": "3BHK + 3T Grand + Maid's",
+        "sizeSqft": "1729",
+        "priceLabel": "Rs. 1.89-1.99 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 1729,
+        "maxAreaSqft": 1729,
+        "price": 18900000
+      },
+      {
+        "type": "3BHK + 3T Grand",
+        "sizeSqft": "1737",
+        "priceLabel": "Rs. 1.87-1.98 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 1737,
+        "maxAreaSqft": 1737,
+        "price": 18700000
+      },
+      {
+        "type": "3BHK + 3T Grand",
+        "sizeSqft": "1764",
+        "priceLabel": "Rs. 1.87-2.00 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 1764,
+        "maxAreaSqft": 1764,
+        "price": 18700000
+      },
+      {
+        "type": "3BHK + 3T Grand",
+        "sizeSqft": "1791",
+        "priceLabel": "Rs. 1.93-2.01 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 1791,
+        "maxAreaSqft": 1791,
+        "price": 19300000
+      },
+      {
+        "type": "3BHK Uber + Maid's",
+        "sizeSqft": "1886",
+        "priceLabel": "Rs. 2.03-2.16 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 1886,
+        "maxAreaSqft": 1886,
+        "price": 20299999
+      },
+      {
+        "type": "3BHK Grand + Study",
+        "sizeSqft": "1962",
+        "priceLabel": "Rs. 2.11-2.23 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 1962,
+        "maxAreaSqft": 1962,
+        "price": 21100000
+      },
+      {
+        "type": "4BHK Grand Duplex",
+        "sizeSqft": "4017",
+        "priceLabel": "Rs. 4.40-4.50 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 4017,
+        "maxAreaSqft": 4017,
+        "price": 44000000
+      },
+      {
+        "type": "4BHK Grand Duplex",
+        "sizeSqft": "4095",
+        "priceLabel": "Rs. 4.56-4.64 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 4095,
+        "maxAreaSqft": 4095,
+        "price": 45599999
+      },
+      {
+        "type": "4BHK Grand Duplex",
+        "sizeSqft": "4124",
+        "priceLabel": "Rs. 4.64-4.68 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 4124,
+        "maxAreaSqft": 4124,
+        "price": 46400000
+      },
+      {
+        "type": "4BHK Grand Duplex",
+        "sizeSqft": "4131",
+        "priceLabel": "Rs. 4.52-4.62 Cr",
+        "priceBasis": "Approx. agreement price",
+        "minAreaSqft": 4131,
+        "maxAreaSqft": 4131,
+        "price": 45199999
+      }
+    ],
+    "specifications": [
+      {
+        "section": "Structure",
+        "description": "Seismic-resistant RCC/system formwork structure; RCC framed clubhouse/amenities."
+      },
+      {
+        "section": "Flooring",
+        "description": "Vitrified in living/dining/kitchen/utility; laminated wooden master bedroom; vitrified/ceramic/wood finish in bathrooms/balconies."
+      },
+      {
+        "section": "Doors & Windows",
+        "description": "Engineered wooden doors; UPVC windows and sliding doors with mosquito mesh."
+      },
+      {
+        "section": "Plumbing",
+        "description": "Jaguar or equivalent water-efficient CP/sanitary fixtures; rainwater harvesting drain pipes."
+      },
+      {
+        "section": "Security",
+        "description": "Passenger/service lifts, security, intercom and CCTV."
+      },
+      {
+        "section": "Electrical",
+        "description": "3-phase grid, premium switches, 50% apartment EB load DG backup and 100% common area backup."
+      }
+    ],
+    "contentSections": [
+      {
+        "section": "More About / Positioning",
+        "summary": "Gym/fitness, 100,000 sq.ft clubhouse, pool/lounge, indoor games, health center, jogging/cycling, sports courts, yoga/activity decks, gardens, kids area/creche, retail, amphitheatre/party area.",
+        "sourceUrl": "https://www.homznspace.com/purva-northern-lights-kiadb-aerospace-park-bangalore/"
+      },
+      {
+        "section": "Location Highlights",
+        "summary": "Large 24.5-acre project with 80% open space, 50+ amenities, 100k sq.ft clubhouse, near KIADB Aerospace Park and airport corridor.",
+        "sourceUrl": "https://www.homznspace.com/purva-northern-lights-kiadb-aerospace-park-bangalore/"
+      },
+      {
+        "section": "Concerns / Cautions",
+        "summary": "Traffic bottlenecks at Hebbal, Thanisandra and ORR; civic amenities still developing.",
+        "sourceUrl": "https://www.homznspace.com/purva-northern-lights-kiadb-aerospace-park-bangalore/"
+      },
+      {
+        "section": "Builder Snapshot",
+        "summary": "Puravankara established in 1975; page lists national footprint and development pipeline.",
+        "sourceUrl": "https://www.homznspace.com/purva-northern-lights-kiadb-aerospace-park-bangalore/"
+      },
+      {
+        "section": "Notes / Data Conflicts",
+        "summary": "",
+        "sourceUrl": "https://www.homznspace.com/purva-northern-lights-kiadb-aerospace-park-bangalore/"
+      }
+    ],
+    "assets": [
+      {
+        "type": "Main project image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2026/03/Main-Purva-Northern-Lights.jpg",
+        "note": "https://www.homznspace.com/purva-northern-lights-kiadb-aerospace-park-bangalore/"
+      },
+      {
+        "type": "Master plan image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2026/03/Master-Plan-Purva-Northern-Lights.jpg",
+        "note": "https://www.homznspace.com/purva-northern-lights-kiadb-aerospace-park-bangalore/"
+      },
+      {
+        "type": "Source page / photos / maps",
+        "url": "https://www.homznspace.com/purva-northern-lights-kiadb-aerospace-park-bangalore/",
+        "note": "https://www.homznspace.com/purva-northern-lights-kiadb-aerospace-park-bangalore/"
+      }
+    ],
+    "pdfDocuments": [
+      {
+        "Project Name": "Purva Northern Lights",
+        "Document Type": "Brochure / PDF",
+        "Direct URL Found": "",
+        "Status / Note": "No explicit .pdf link exposed in the parsed page content inspected; page title mentions brochure/floor plan but direct PDFs appear lead-gated or not visible.",
+        "Source Page": "https://www.homznspace.com/purva-northern-lights-kiadb-aerospace-park-bangalore/"
+      },
+      {
+        "Project Name": "Purva Northern Lights",
+        "Document Type": "Floor Plan / Master Plan",
+        "Direct URL Found": "https://www.homznspace.com/wp-content/uploads/2026/03/Master-Plan-Purva-Northern-Lights.jpg",
+        "Status / Note": "Direct master-plan image captured where exposed; PDF not found.",
+        "Source Page": "https://www.homznspace.com/purva-northern-lights-kiadb-aerospace-park-bangalore/"
+      }
+    ],
+    "localBrochure": {
+      "fileName": "",
+      "relativePath": "",
+      "pages": 0,
+      "extractStatus": "not-provided",
+      "textSample": "",
+      "highlights": []
+    },
+    "sourceIndex": {
+      "No": "3",
+      "Project Name": "Purva Northern Lights",
+      "Source URL": "https://www.homznspace.com/purva-northern-lights-kiadb-aerospace-park-bangalore/",
+      "Page Date": "June 8, 2026",
+      "Last Updated": "10-Jun-2026",
+      "Main Image URL": "https://www.homznspace.com/wp-content/uploads/2026/03/Main-Purva-Northern-Lights.jpg",
+      "Master Plan Image URL": "https://www.homznspace.com/wp-content/uploads/2026/03/Master-Plan-Purva-Northern-Lights.jpg"
+    },
+    "tags": [
+      "4 bhk",
+      "apartment",
+      "bagalur",
+      "kiadb aerospace park",
+      "north bengaluru"
+    ],
+    "heroTagline": "2, 3, 4 BHK in KIADB Aerospace Park, Bagalur by Puravankara / KVN.",
+    "cpVerdict": "Large 24.5-acre project with 80% open space, 50+ amenities, 100k sq.ft clubhouse, near KIADB Aerospace Park and airport corridor.",
+    "idealFor": [
+      "2, 3, 4 BHK",
+      "Bagalur / KIADB Aerospace Park / North Bengaluru",
+      "Apartment"
+    ],
+    "specialPros": [
+      {
+        "title": "Location fit",
+        "description": "Large 24.5-acre project with 80% open space, 50+ amenities, 100k sq.ft clubhouse, near KIADB Aerospace Park and airport corridor.",
+        "proof": "Gummanahalli, Bengaluru, Karnataka 562149"
+      },
+      {
+        "title": "Project scale",
+        "description": "24.5 Acres with 2600+ Units and 8 Towers.",
+        "proof": "Workbook Projects_Master"
+      },
+      {
+        "title": "Amenity depth",
+        "description": "Gym/fitness, 100,000 sq.ft clubhouse, pool/lounge, indoor games, health center, jogging/cycling, sports courts, yoga/activity decks, gardens, kids area/creche, retail, amphitheatre/party area.",
+        "proof": "12 amenities extracted"
+      }
+    ],
+    "locationInsights": [
+      {
+        "label": "Micro-market",
+        "value": "Bagalur / KIADB Aerospace Park / North Bengaluru",
+        "note": "Compare commute, civic maturity, and competing supply before visit."
+      },
+      {
+        "label": "Address",
+        "value": "KIADB Aerospace Park, Bagalur",
+        "note": "Gummanahalli, Bengaluru, Karnataka 562149"
+      },
+      {
+        "label": "Concern to check",
+        "value": "Traffic / civic checks",
+        "note": "Traffic bottlenecks at Hebbal, Thanisandra and ORR; civic amenities still developing."
+      }
+    ],
+    "marketInsights": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 1.18 Cr onwards",
+        "note": "Approx. agreement prices from Rs. 1.18 Cr to Rs. 4.68 Cr across 2, 3 and 4 BHK duplex variants."
+      },
+      {
+        "label": "Possession",
+        "value": "Dec 2029 onwards",
+        "note": "Verify phase-wise timeline and agreement terms."
+      },
+      {
+        "label": "RERA",
+        "value": "Verify with advisor",
+        "note": "Check phase-wise RERA details before booking."
+      }
+    ],
+    "floorPlans": [
+      {
+        "title": "2BHK + 2T Comfort",
+        "configuration": "2BHK + 2T Comfort",
+        "areaSqft": 1097,
+        "brochureUrl": ""
+      },
+      {
+        "title": "2BHK + 2T Comfort",
+        "configuration": "2BHK + 2T Comfort",
+        "areaSqft": 1104,
+        "brochureUrl": ""
+      },
+      {
+        "title": "2BHK Grand",
+        "configuration": "2BHK Grand",
+        "areaSqft": 1275,
+        "brochureUrl": ""
+      },
+      {
+        "title": "2BHK + 2T Grand Corner",
+        "configuration": "2BHK + 2T Grand Corner",
+        "areaSqft": 1327,
+        "brochureUrl": ""
+      },
+      {
+        "title": "2BHK + 2T Grand Corner",
+        "configuration": "2BHK + 2T Grand Corner",
+        "areaSqft": 1336,
+        "brochureUrl": ""
+      },
+      {
+        "title": "3BHK Grand",
+        "configuration": "3BHK Grand",
+        "areaSqft": 1685,
+        "brochureUrl": ""
+      },
+      {
+        "title": "3BHK Grand Corner",
+        "configuration": "3BHK Grand Corner",
+        "areaSqft": 1687,
+        "brochureUrl": ""
+      },
+      {
+        "title": "3BHK + 3T Grand + Maid's",
+        "configuration": "3BHK + 3T Grand + Maid's",
+        "areaSqft": 1729,
+        "brochureUrl": ""
+      }
+    ],
+    "paymentPlan": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 1.18 Cr onwards",
+        "note": "Basic price, car parking and clubhouse charges."
+      },
+      {
+        "label": "Extras",
+        "value": "As applicable",
+        "note": "PLC, GST, maintenance, BWSSB/BESCOM, franking, stamp duty and registration charges extra."
+      },
+      {
+        "label": "Possession",
+        "value": "Dec 2029 onwards",
+        "note": "Verify phase and tower-specific handover date."
+      }
+    ],
+    "leadMagnets": [
+      {
+        "title": "Get current price sheet",
+        "description": "Receive latest availability and unit-wise pricing for Purva Northern Lights.",
+        "cta": "Send price sheet",
+        "type": "price-sheet"
+      },
+      {
+        "title": "Request brochure",
+        "description": "Get brochure/master-plan details and an advisor summary.",
+        "cta": "Send brochure",
+        "type": "brochure"
+      },
+      {
+        "title": "Plan a site visit",
+        "description": "Pick a visit window and questions to verify on-site.",
+        "cta": "Plan visit",
+        "type": "site-visit"
+      }
+    ],
+    "visitWindows": [
+      "Today evening",
+      "Tomorrow morning",
+      "Weekend guided visit"
+    ],
+    "priceHistoryNote": "Price and availability should be verified against current inventory, floor rise, phase, PLC, GST and registration charges.",
+    "searchText": "purva northern lights puravankara / kvn kiadb aerospace park, bagalur bagalur / kiadb aerospace park / north bengaluru 2, 3, 4 bhk gym/fitness, 100,000 sq.ft clubhouse, pool/lounge, indoor games, health center, jogging/cycling, sports courts, yoga/activity decks, gardens, kids area/creche, retail, amphitheatre/party area. gym/fitness zone 100,000 sq.ft clubhouse swimming pool/lounge indoor games zone health center jogging/cycling track multiple sports courts activity/yoga deck landscaped gardens kids play area/creche retail spaces amphitheatre/party area 4 bhk apartment bagalur kiadb aerospace park north bengaluru"
+  },
+  {
+    "schemaVersion": "2026-06-11.project.v1",
+    "sourceId": "4",
+    "slug": "assetz-sora-and-saki",
+    "title": "Assetz Sora and Saki",
+    "developerName": "Assetz Group",
+    "category": "Apartment",
+    "listingType": "new-launch",
+    "propertyType": "apartment",
+    "city": "Bengaluru",
+    "locality": "Bagalur, Gummanahalli",
+    "microMarket": "Bagalur / BK Halli / KIADB Aerospace Park",
+    "address": "4MWJ+QCR, Gummanahalli, Bengaluru, Karnataka 562149",
+    "sourceUrl": "https://www.homznspace.com/assetz-sora-and-saki-bagalur-bangalore/",
+    "pageDate": "June 8, 2026",
+    "lastUpdated": "10-Jun-2026",
+    "views": 22577,
+    "commentCountShown": 1,
+    "projectStatus": "active",
+    "displayStatus": "Oct 2028 onwards",
+    "verified": true,
+    "featured": true,
+    "premium": true,
+    "reraNumber": "",
+    "reraApproved": false,
+    "configuration": "3 BHK listed in configuration; unit table also includes Studios, 2 BHK+Studio and 4 BHK.",
+    "unitSizeRange": "248 to 2168 sq.ft",
+    "areaSqft": 248,
+    "minAreaSqft": 248,
+    "maxAreaSqft": 2168,
+    "bedrooms": 4,
+    "price": 2800000,
+    "minPrice": 2800000,
+    "maxPrice": 26400000,
+    "priceLabel": "Rs. 28 Lacs onwards",
+    "priceRangeSummary": "Rs. 28 Lacs for Studio to Rs. 2.64 Cr for 4 BHK; 2 BHK starts Rs. 1.92 Cr; 3 BHK variants from Rs. 1.98 Cr.",
+    "possessionStatus": "Oct 2028 onwards",
+    "furnishing": "Unfurnished",
+    "status": "Oct 2028 onwards",
+    "landArea": "5.8 Acres",
+    "unitCount": "358 Units",
+    "towerCount": "2 Towers",
+    "floorStructure": "B + G + 18 Floors",
+    "openSpace": "Eco-luxury theme; sustainable construction, water, waste, energy and landscape management mentioned.",
+    "clubhouse": "Fully equipped clubhouse",
+    "costComponents": "Basic, car parking, legal, clubhouse; basic PLC, GST, maintenance, BWSSB/BESCOM included.",
+    "extras": "Franking, stamp duty and registration charges extra.",
+    "rating": 3.4,
+    "reviewCount": 49,
+    "description": "Clubhouse, gardens, gym, pool, recreation rooms, outdoor sports, children's play area, AV room, party hall, 24/7 security.",
+    "shortDescription": "Strategic Bagalur/KIADB location; North Bangalore investment angle; Assetz brand.",
+    "image": "https://www.homznspace.com/wp-content/uploads/2024/03/Main-Elevation-Assetz-Sora-and-Saki.jpg",
+    "heroImage": "https://www.homznspace.com/wp-content/uploads/2024/03/Main-Elevation-Assetz-Sora-and-Saki.jpg",
+    "gallery": [
+      "https://www.homznspace.com/wp-content/uploads/2024/03/Main-Elevation-Assetz-Sora-and-Saki.jpg"
+    ],
+    "masterPlanImage": "",
+    "amenities": [
+      "Gymnasium",
+      "Clubhouse",
+      "Swimming Pool",
+      "Indoor Games Zone",
+      "Salon & Spa",
+      "Jogging Track",
+      "Sports Courts",
+      "Activity/Yoga Deck",
+      "Landscaped Gardens",
+      "Kids Play Area/Creche",
+      "Retail Spaces",
+      "Amphitheatre/Party Area"
+    ],
+    "amenitiesSummary": "Clubhouse, gardens, gym, pool, recreation rooms, outdoor sports, children's play area, AV room, party hall, 24/7 security.",
+    "nearbyLandmarks": [
+      "Strategic Bagalur/KIADB location",
+      "North Bangalore investment angle",
+      "Assetz brand"
+    ],
+    "investmentHighlights": [
+      "Strategic Bagalur/KIADB location",
+      "North Bangalore investment angle",
+      "Assetz brand"
+    ],
+    "expertPositives": "Strategic Bagalur/KIADB location; North Bangalore investment angle; Assetz brand.",
+    "expertConcerns": "Traffic bottlenecks and civic amenities still developing.",
+    "builderSnapshot": "Assetz Group founded in 2006; page mentions commercial, residential, warehousing and fund management interests.",
+    "builderTrackRecord": {
+      "ongoing": "9",
+      "upcoming": "1",
+      "completed": "5"
+    },
+    "notesConflicts": "Page summary says spacious 3 BHK, but unit table includes Studio, 2 BHK+Studio and 4 BHK; expert note mentions close to 10 acres/open spaces while configuration table shows 5.8 acres.",
+    "unitVariants": [
+      {
+        "type": "Studio",
+        "sizeSqft": "248",
+        "priceLabel": "Rs. 28 Lacs",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 248,
+        "maxAreaSqft": 248,
+        "price": 2800000
+      },
+      {
+        "type": "Studio",
+        "sizeSqft": "285",
+        "priceLabel": "Rs. 31 Lacs",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 285,
+        "maxAreaSqft": 285,
+        "price": 3100000
+      },
+      {
+        "type": "2 BHK + 2T",
+        "sizeSqft": "1537",
+        "priceLabel": "Rs. 1.92 Cr",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1537,
+        "maxAreaSqft": 1537,
+        "price": 19200000
+      },
+      {
+        "type": "3 BHK + 3T",
+        "sizeSqft": "1670",
+        "priceLabel": "Rs. 1.98 Cr",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1670,
+        "maxAreaSqft": 1670,
+        "price": 19800000
+      },
+      {
+        "type": "2 BHK + 2T + Studio",
+        "sizeSqft": "1785",
+        "priceLabel": "Rs. 2.21 Cr",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1785,
+        "maxAreaSqft": 1785,
+        "price": 22100000
+      },
+      {
+        "type": "3 BHK + 3T",
+        "sizeSqft": "1883",
+        "priceLabel": "Rs. 2.26 Cr",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1883,
+        "maxAreaSqft": 1883,
+        "price": 22599999
+      },
+      {
+        "type": "3 BHK + Studio",
+        "sizeSqft": "2168",
+        "priceLabel": "Rs. 2.57 Cr",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2168,
+        "maxAreaSqft": 2168,
+        "price": 25700000
+      },
+      {
+        "type": "4 BHK",
+        "sizeSqft": "2168",
+        "priceLabel": "Rs. 2.64 Cr",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2168,
+        "maxAreaSqft": 2168,
+        "price": 26400000
+      }
+    ],
+    "specifications": [
+      {
+        "section": "Structure",
+        "description": "Seismic-resistant RCC structure using system formwork; RCC framed clubhouse and amenities."
+      },
+      {
+        "section": "Flooring",
+        "description": "Glazed vitrified in living/dining/kitchen/utility; laminated wooden master bedroom; vitrified/ceramic/wood finish in bathrooms/balcony."
+      },
+      {
+        "section": "Doors & Windows",
+        "description": "Engineered wooden main and bedroom/toilet doors; UPVC windows/sliding doors with mosquito mesh."
+      },
+      {
+        "section": "Plumbing",
+        "description": "Jaguar/equivalent water-efficient CP and sanitary fixtures; rainwater harvesting drain pipes."
+      },
+      {
+        "section": "Security",
+        "description": "3 elevators per block, 24/7 security with intercom, CCTV."
+      },
+      {
+        "section": "Electrical",
+        "description": "Studio 2kW, 2BHK 4kW, 3BHK 5kW; premium switches; 50% apartment and 100% common DG backup."
+      }
+    ],
+    "contentSections": [
+      {
+        "section": "More About / Positioning",
+        "summary": "Clubhouse, gardens, gym, pool, recreation rooms, outdoor sports, children's play area, AV room, party hall, 24/7 security.",
+        "sourceUrl": "https://www.homznspace.com/assetz-sora-and-saki-bagalur-bangalore/"
+      },
+      {
+        "section": "Location Highlights",
+        "summary": "Strategic Bagalur/KIADB location; North Bangalore investment angle; Assetz brand.",
+        "sourceUrl": "https://www.homznspace.com/assetz-sora-and-saki-bagalur-bangalore/"
+      },
+      {
+        "section": "Concerns / Cautions",
+        "summary": "Traffic bottlenecks and civic amenities still developing.",
+        "sourceUrl": "https://www.homznspace.com/assetz-sora-and-saki-bagalur-bangalore/"
+      },
+      {
+        "section": "Builder Snapshot",
+        "summary": "Assetz Group founded in 2006; page mentions commercial, residential, warehousing and fund management interests.",
+        "sourceUrl": "https://www.homznspace.com/assetz-sora-and-saki-bagalur-bangalore/"
+      },
+      {
+        "section": "Notes / Data Conflicts",
+        "summary": "Page summary says spacious 3 BHK, but unit table includes Studio, 2 BHK+Studio and 4 BHK; expert note mentions close to 10 acres/open spaces while configuration table shows 5.8 acres.",
+        "sourceUrl": "https://www.homznspace.com/assetz-sora-and-saki-bagalur-bangalore/"
+      }
+    ],
+    "assets": [
+      {
+        "type": "Main project image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2024/03/Main-Elevation-Assetz-Sora-and-Saki.jpg",
+        "note": "https://www.homznspace.com/assetz-sora-and-saki-bagalur-bangalore/"
+      },
+      {
+        "type": "Master plan image",
+        "url": "",
+        "note": "No direct image URL exposed in parsed page content"
+      },
+      {
+        "type": "Source page / photos / maps",
+        "url": "https://www.homznspace.com/assetz-sora-and-saki-bagalur-bangalore/",
+        "note": "https://www.homznspace.com/assetz-sora-and-saki-bagalur-bangalore/"
+      }
+    ],
+    "pdfDocuments": [
+      {
+        "Project Name": "Assetz Sora and Saki",
+        "Document Type": "Brochure / PDF",
+        "Direct URL Found": "",
+        "Status / Note": "No explicit .pdf link exposed in the parsed page content inspected; page title mentions brochure/floor plan but direct PDFs appear lead-gated or not visible.",
+        "Source Page": "https://www.homznspace.com/assetz-sora-and-saki-bagalur-bangalore/"
+      },
+      {
+        "Project Name": "Assetz Sora and Saki",
+        "Document Type": "Floor Plan / Master Plan",
+        "Direct URL Found": "",
+        "Status / Note": "Direct master-plan image captured where exposed; PDF not found.",
+        "Source Page": "https://www.homznspace.com/assetz-sora-and-saki-bagalur-bangalore/"
+      }
+    ],
+    "localBrochure": {
+      "fileName": "Sora&Saki - E-Brochure.pdf",
+      "relativePath": "additional data/Sora&Saki - E-Brochure.pdf",
+      "pages": 23,
+      "extractStatus": "image-or-scan-pdf",
+      "textSample": "",
+      "highlights": []
+    },
+    "sourceIndex": {
+      "No": "4",
+      "Project Name": "Assetz Sora and Saki",
+      "Source URL": "https://www.homznspace.com/assetz-sora-and-saki-bagalur-bangalore/",
+      "Page Date": "June 8, 2026",
+      "Last Updated": "10-Jun-2026",
+      "Main Image URL": "https://www.homznspace.com/wp-content/uploads/2024/03/Main-Elevation-Assetz-Sora-and-Saki.jpg",
+      "Master Plan Image URL": ""
+    },
+    "tags": [
+      "2 bhk",
+      "3 bhk",
+      "4 bhk",
+      "apartment",
+      "bagalur",
+      "bk halli",
+      "kiadb aerospace park"
+    ],
+    "heroTagline": "3 BHK listed in configuration; unit table also includes Studios, 2 BHK+Studio and 4 BHK. in Bagalur, Gummanahalli by Assetz Group.",
+    "cpVerdict": "Strategic Bagalur/KIADB location; North Bangalore investment angle; Assetz brand.",
+    "idealFor": [
+      "3 BHK listed in configuration; unit table also includes Studios, 2 BHK+Studio and 4 BHK.",
+      "Bagalur / BK Halli / KIADB Aerospace Park",
+      "Apartment"
+    ],
+    "specialPros": [
+      {
+        "title": "Location fit",
+        "description": "Strategic Bagalur/KIADB location; North Bangalore investment angle; Assetz brand.",
+        "proof": "4MWJ+QCR, Gummanahalli, Bengaluru, Karnataka 562149"
+      },
+      {
+        "title": "Project scale",
+        "description": "5.8 Acres with 358 Units and 2 Towers.",
+        "proof": "Workbook Projects_Master"
+      },
+      {
+        "title": "Amenity depth",
+        "description": "Clubhouse, gardens, gym, pool, recreation rooms, outdoor sports, children's play area, AV room, party hall, 24/7 security.",
+        "proof": "12 amenities extracted"
+      }
+    ],
+    "locationInsights": [
+      {
+        "label": "Micro-market",
+        "value": "Bagalur / BK Halli / KIADB Aerospace Park",
+        "note": "Compare commute, civic maturity, and competing supply before visit."
+      },
+      {
+        "label": "Address",
+        "value": "Bagalur, Gummanahalli",
+        "note": "4MWJ+QCR, Gummanahalli, Bengaluru, Karnataka 562149"
+      },
+      {
+        "label": "Concern to check",
+        "value": "Traffic / civic checks",
+        "note": "Traffic bottlenecks and civic amenities still developing."
+      }
+    ],
+    "marketInsights": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 28 Lacs onwards",
+        "note": "Rs. 28 Lacs for Studio to Rs. 2.64 Cr for 4 BHK; 2 BHK starts Rs. 1.92 Cr; 3 BHK variants from Rs. 1.98 Cr."
+      },
+      {
+        "label": "Possession",
+        "value": "Oct 2028 onwards",
+        "note": "Verify phase-wise timeline and agreement terms."
+      },
+      {
+        "label": "RERA",
+        "value": "Verify with advisor",
+        "note": "Check phase-wise RERA details before booking."
+      }
+    ],
+    "floorPlans": [
+      {
+        "title": "Studio",
+        "configuration": "Studio",
+        "areaSqft": 248,
+        "brochureUrl": "additional data/Sora&Saki - E-Brochure.pdf"
+      },
+      {
+        "title": "Studio",
+        "configuration": "Studio",
+        "areaSqft": 285,
+        "brochureUrl": "additional data/Sora&Saki - E-Brochure.pdf"
+      },
+      {
+        "title": "2 BHK + 2T",
+        "configuration": "2 BHK + 2T",
+        "areaSqft": 1537,
+        "brochureUrl": "additional data/Sora&Saki - E-Brochure.pdf"
+      },
+      {
+        "title": "3 BHK + 3T",
+        "configuration": "3 BHK + 3T",
+        "areaSqft": 1670,
+        "brochureUrl": "additional data/Sora&Saki - E-Brochure.pdf"
+      },
+      {
+        "title": "2 BHK + 2T + Studio",
+        "configuration": "2 BHK + 2T + Studio",
+        "areaSqft": 1785,
+        "brochureUrl": "additional data/Sora&Saki - E-Brochure.pdf"
+      },
+      {
+        "title": "3 BHK + 3T",
+        "configuration": "3 BHK + 3T",
+        "areaSqft": 1883,
+        "brochureUrl": "additional data/Sora&Saki - E-Brochure.pdf"
+      },
+      {
+        "title": "3 BHK + Studio",
+        "configuration": "3 BHK + Studio",
+        "areaSqft": 2168,
+        "brochureUrl": "additional data/Sora&Saki - E-Brochure.pdf"
+      },
+      {
+        "title": "4 BHK",
+        "configuration": "4 BHK",
+        "areaSqft": 2168,
+        "brochureUrl": "additional data/Sora&Saki - E-Brochure.pdf"
+      }
+    ],
+    "paymentPlan": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 28 Lacs onwards",
+        "note": "Basic, car parking, legal, clubhouse; basic PLC, GST, maintenance, BWSSB/BESCOM included."
+      },
+      {
+        "label": "Extras",
+        "value": "As applicable",
+        "note": "Franking, stamp duty and registration charges extra."
+      },
+      {
+        "label": "Possession",
+        "value": "Oct 2028 onwards",
+        "note": "Verify phase and tower-specific handover date."
+      }
+    ],
+    "leadMagnets": [
+      {
+        "title": "Get current price sheet",
+        "description": "Receive latest availability and unit-wise pricing for Assetz Sora and Saki.",
+        "cta": "Send price sheet",
+        "type": "price-sheet"
+      },
+      {
+        "title": "Request brochure",
+        "description": "Get brochure/master-plan details and an advisor summary.",
+        "cta": "Send brochure",
+        "type": "brochure"
+      },
+      {
+        "title": "Plan a site visit",
+        "description": "Pick a visit window and questions to verify on-site.",
+        "cta": "Plan visit",
+        "type": "site-visit"
+      }
+    ],
+    "visitWindows": [
+      "Today evening",
+      "Tomorrow morning",
+      "Weekend guided visit"
+    ],
+    "priceHistoryNote": "Price and availability should be verified against current inventory, floor rise, phase, PLC, GST and registration charges.",
+    "searchText": "assetz sora and saki assetz group bagalur, gummanahalli bagalur / bk halli / kiadb aerospace park 3 bhk listed in configuration; unit table also includes studios, 2 bhk+studio and 4 bhk. clubhouse, gardens, gym, pool, recreation rooms, outdoor sports, children's play area, av room, party hall, 24/7 security. gymnasium clubhouse swimming pool indoor games zone salon & spa jogging track sports courts activity/yoga deck landscaped gardens kids play area/creche retail spaces amphitheatre/party area 2 bhk 3 bhk 4 bhk apartment bagalur bk halli kiadb aerospace park"
+  },
+  {
+    "schemaVersion": "2026-06-11.project.v1",
+    "sourceId": "5",
+    "slug": "nambiar-district-25",
+    "title": "Nambiar District 25",
+    "developerName": "Nambiar Builders",
+    "category": "Apartment Township",
+    "listingType": "new-launch",
+    "propertyType": "apartment",
+    "city": "Bengaluru",
+    "locality": "Muthanallur Cross, Off Sarjapur Road",
+    "microMarket": "Sarjapur Road / Muthanallur / Dommasandra",
+    "address": "CD Road, Dommasandra, Bengaluru, Karnataka 562125",
+    "sourceUrl": "https://www.homznspace.com/nambiar-district-25-sarjapur-bangalore/",
+    "pageDate": "June 8, 2026",
+    "lastUpdated": "10-Jun-2026",
+    "views": 24377,
+    "commentCountShown": 1,
+    "projectStatus": "active",
+    "displayStatus": "Dec 2028 onwards; Phase 1",
+    "verified": true,
+    "featured": true,
+    "premium": true,
+    "reraNumber": "",
+    "reraApproved": false,
+    "configuration": "2, 2.5, 3, 3.5, 4 BHK",
+    "unitSizeRange": "1266 to 2936 sq.ft",
+    "areaSqft": 1266,
+    "minAreaSqft": 1266,
+    "maxAreaSqft": 2936,
+    "bedrooms": 4,
+    "price": 17000000,
+    "minPrice": 17000000,
+    "maxPrice": 39400000,
+    "priceLabel": "Rs. 1.70 Cr onwards",
+    "priceRangeSummary": "Rs. 1.70 Cr to Rs. 3.94 Cr onwards across 2 to 4.5 BHK variants.",
+    "possessionStatus": "Dec 2028 onwards; Phase 1",
+    "furnishing": "Unfurnished",
+    "status": "Dec 2028 onwards; Phase 1",
+    "landArea": "63 Acres in configuration; 100-acre township total mentioned",
+    "unitCount": "796 Units in Phase 1",
+    "towerCount": "6 Towers",
+    "floorStructure": "4B + G + 32/33 Floors",
+    "openSpace": "80% open space, 5000+ trees, 42-acre lake mentioned in page summary.",
+    "clubhouse": "3 lakh sq.ft clubhouses",
+    "costComponents": "Land/villa cost wording appears on page, legal, corpus, clubhouse, GST, maintenance, BWSSB/BESCOM.",
+    "extras": "Premium location, franking, stamp duty and registration charges extra.",
+    "rating": 4.3,
+    "reviewCount": 35,
+    "description": "Gym, large clubhouses, pool, indoor games, kids area, jogging/skate track, sports courts, amphitheatre, 5000+ trees, party areas, entertainment, health center, mall/tech space, yoga decks, pet parks.",
+    "shortDescription": "Large mixed-use township, MIVAN construction, 4 units/floor, no shared walls, near Sarjapur Road employment belt and proposed metro.",
+    "image": "https://www.homznspace.com/wp-content/uploads/2025/01/Main-Elevation-Nambiar-District-25.jpg",
+    "heroImage": "https://www.homznspace.com/wp-content/uploads/2025/01/Main-Elevation-Nambiar-District-25.jpg",
+    "gallery": [
+      "https://www.homznspace.com/wp-content/uploads/2025/01/Main-Elevation-Nambiar-District-25.jpg",
+      "https://www.homznspace.com/wp-content/uploads/2025/01/Master-Plan-Nambiar-District-25.jpg"
+    ],
+    "masterPlanImage": "https://www.homznspace.com/wp-content/uploads/2025/01/Master-Plan-Nambiar-District-25.jpg",
+    "amenities": [
+      "Gymnasium",
+      "3 Lakh sq.ft Clubhouses",
+      "Swimming Pool",
+      "Indoor Games Zone",
+      "Kids Play Area/Creche",
+      "Jogging/Skate Track",
+      "Sports Courts",
+      "Open Amphitheatre",
+      "5000+ Tree Landscaped Greens",
+      "Multipurpose Party Areas",
+      "Entertainment Zone",
+      "Health Center",
+      "22+ Acre Mall & Tech Space",
+      "Aerobics/Yoga Decks",
+      "Pet Parks"
+    ],
+    "amenitiesSummary": "Gym, large clubhouses, pool, indoor games, kids area, jogging/skate track, sports courts, amphitheatre, 5000+ trees, party areas, entertainment, health center, mall/tech space, yoga decks, pet parks.",
+    "nearbyLandmarks": [
+      "Large mixed-use township, MIVAN construction, 4 units/floor, no shared walls, near Sarjapur Road employment belt",
+      "proposed metro"
+    ],
+    "investmentHighlights": [
+      "Large mixed-use township, MIVAN construction, 4 units/floor, no shared walls, near Sarjapur Road employment belt",
+      "proposed metro"
+    ],
+    "expertPositives": "Large mixed-use township, MIVAN construction, 4 units/floor, no shared walls, near Sarjapur Road employment belt and proposed metro.",
+    "expertConcerns": "Traffic bottlenecks at Electronic City, Sarjapur Road, Dommasandra and Jigani-Bommasandra; distance from CBD/North Bangalore.",
+    "builderSnapshot": "Nambiar Builders described as Bangalore-based developer with gated communities, layouts, apartments and villas.",
+    "builderTrackRecord": {
+      "ongoing": "3",
+      "upcoming": "1",
+      "completed": "3"
+    },
+    "notesConflicts": "Configuration table says 63 acres while page summary emphasizes 100-acre township.",
+    "unitVariants": [
+      {
+        "type": "2 BHK",
+        "sizeSqft": "1266",
+        "priceLabel": "Rs. 1.70 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1266,
+        "maxAreaSqft": 1266,
+        "price": 17000000
+      },
+      {
+        "type": "3 BHK + 2T",
+        "sizeSqft": "1498",
+        "priceLabel": "Rs. 2.01 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1498,
+        "maxAreaSqft": 1498,
+        "price": 20099999
+      },
+      {
+        "type": "3 BHK + 3T",
+        "sizeSqft": "1683",
+        "priceLabel": "Rs. 2.26 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1683,
+        "maxAreaSqft": 1683,
+        "price": 22599999
+      },
+      {
+        "type": "3 BHK + 3T + PR",
+        "sizeSqft": "2043",
+        "priceLabel": "Rs. 2.74 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2043,
+        "maxAreaSqft": 2043,
+        "price": 27400000
+      },
+      {
+        "type": "3 BHK + 3T + PR",
+        "sizeSqft": "2051",
+        "priceLabel": "Rs. 2.75 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2051,
+        "maxAreaSqft": 2051,
+        "price": 27500000
+      },
+      {
+        "type": "4 BHK + 4T + PR",
+        "sizeSqft": "2583",
+        "priceLabel": "Rs. 3.47 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2583,
+        "maxAreaSqft": 2583,
+        "price": 34700000
+      },
+      {
+        "type": "4.5 BHK + 4T + PR",
+        "sizeSqft": "2936",
+        "priceLabel": "Rs. 3.94 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2936,
+        "maxAreaSqft": 2936,
+        "price": 39400000
+      }
+    ],
+    "specifications": [
+      {
+        "section": "Structure",
+        "description": "MIVAN superstructure and concrete block masonry."
+      },
+      {
+        "section": "Flooring",
+        "description": "Vitrified tiles in foyer/living/dining/corridors/bedrooms; anti-skid ceramic in baths/balcony."
+      },
+      {
+        "section": "Doors & Windows",
+        "description": "Engineered wood flush doors; UPVC/aluminium windows and sliding external doors."
+      },
+      {
+        "section": "Plumbing",
+        "description": "Countertop washbasins, EWC/chrome fittings; rainwater systems."
+      },
+      {
+        "section": "Security",
+        "description": "3 passenger lifts + 1 service lift per tower, security, intercom and CCTV."
+      },
+      {
+        "section": "Electrical",
+        "description": "BESCOM power, concealed PVC-insulated copper wiring, power backup for common areas and units at additional cost."
+      }
+    ],
+    "contentSections": [
+      {
+        "section": "More About / Positioning",
+        "summary": "Gym, large clubhouses, pool, indoor games, kids area, jogging/skate track, sports courts, amphitheatre, 5000+ trees, party areas, entertainment, health center, mall/tech space, yoga decks, pet parks.",
+        "sourceUrl": "https://www.homznspace.com/nambiar-district-25-sarjapur-bangalore/"
+      },
+      {
+        "section": "Location Highlights",
+        "summary": "Large mixed-use township, MIVAN construction, 4 units/floor, no shared walls, near Sarjapur Road employment belt and proposed metro.",
+        "sourceUrl": "https://www.homznspace.com/nambiar-district-25-sarjapur-bangalore/"
+      },
+      {
+        "section": "Concerns / Cautions",
+        "summary": "Traffic bottlenecks at Electronic City, Sarjapur Road, Dommasandra and Jigani-Bommasandra; distance from CBD/North Bangalore.",
+        "sourceUrl": "https://www.homznspace.com/nambiar-district-25-sarjapur-bangalore/"
+      },
+      {
+        "section": "Builder Snapshot",
+        "summary": "Nambiar Builders described as Bangalore-based developer with gated communities, layouts, apartments and villas.",
+        "sourceUrl": "https://www.homznspace.com/nambiar-district-25-sarjapur-bangalore/"
+      },
+      {
+        "section": "Notes / Data Conflicts",
+        "summary": "Configuration table says 63 acres while page summary emphasizes 100-acre township.",
+        "sourceUrl": "https://www.homznspace.com/nambiar-district-25-sarjapur-bangalore/"
+      }
+    ],
+    "assets": [
+      {
+        "type": "Main project image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2025/01/Main-Elevation-Nambiar-District-25.jpg",
+        "note": "https://www.homznspace.com/nambiar-district-25-sarjapur-bangalore/"
+      },
+      {
+        "type": "Master plan image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2025/01/Master-Plan-Nambiar-District-25.jpg",
+        "note": "https://www.homznspace.com/nambiar-district-25-sarjapur-bangalore/"
+      },
+      {
+        "type": "Source page / photos / maps",
+        "url": "https://www.homznspace.com/nambiar-district-25-sarjapur-bangalore/",
+        "note": "https://www.homznspace.com/nambiar-district-25-sarjapur-bangalore/"
+      }
+    ],
+    "pdfDocuments": [
+      {
+        "Project Name": "Nambiar District 25",
+        "Document Type": "Brochure / PDF",
+        "Direct URL Found": "",
+        "Status / Note": "No explicit .pdf link exposed in the parsed page content inspected; page title mentions brochure/floor plan but direct PDFs appear lead-gated or not visible.",
+        "Source Page": "https://www.homznspace.com/nambiar-district-25-sarjapur-bangalore/"
+      },
+      {
+        "Project Name": "Nambiar District 25",
+        "Document Type": "Floor Plan / Master Plan",
+        "Direct URL Found": "https://www.homznspace.com/wp-content/uploads/2025/01/Master-Plan-Nambiar-District-25.jpg",
+        "Status / Note": "Direct master-plan image captured where exposed; PDF not found.",
+        "Source Page": "https://www.homznspace.com/nambiar-district-25-sarjapur-bangalore/"
+      }
+    ],
+    "localBrochure": {
+      "fileName": "D25 Phase 2 Presenter 14.10.25 latest.pdf",
+      "relativePath": "additional data/D25 Phase 2 Presenter 14.10.25 latest.pdf",
+      "pages": 86,
+      "extractStatus": "text-extracted",
+      "textSample": "2, 3 & 4 BHK Residences. Off Sarjapur Road ADMIRED BY FAMILIES. AWARDED BY JURIES. Live The Soho Life Artistic Impression www.nambiarbuilders.com Artistic Impression Artistic Impression. Images are indicative. For representation only. ACCOLADES 2025 Artistic Impression AN ENVIABLE ADDRESS Chandapura Road To Hosur Road Hosur Road Sarjapur Road Bethany High Sarjapur TISB Greenwood High Dommasandra Central Mall Wipro SEZ Oakridge International School Electronic City Phase 1 Varthur Road BTM To Whitefield and Bengaluru International Airport To Hebbal To MG Road NAKSHATRA Anekal Electronic City Phase 2 Forum Value Mall Muthanallur Cross Upcoming Muthanallur Metro Station Ibbaluru junction Namma Metro Suburban Rail Nrtwork MASTER PLAN Artistic Impression Proposed Commercial Development Future Development Artistic Impression OUTDOOR AMENITIES CLUBHOUSEPHASE 1 & 2 01. Carrige way with cycle lane 02. Verge tree line 03. Raised pedestrain crossing 04. Treeline 05. Shared lane 06. Treeline with benches 07. Podium driveway 08. Podium dropoff 09. Parking on podium 10. Cycle stand 11. Raised bus halt zone (School bus bay) 12. Wating area-semi covered in boulevard 13. Open Pavillions 14. Maidan wit",
+      "highlights": [
+        "ACCOLADES 2025 Artistic Impression AN ENVIABLE ADDRESS Chandapura Road To Hosur Road Hosur Road Sarjapur Road Bethany High Sarjapur TISB Greenwood High Dommasandra Central Mall Wipro SEZ Oakridge International School Electronic City Phase 1 Varthur Road BTM To",
+        "Raised bus halt zone (School bus bay) 12."
+      ]
+    },
+    "sourceIndex": {
+      "No": "5",
+      "Project Name": "Nambiar District 25",
+      "Source URL": "https://www.homznspace.com/nambiar-district-25-sarjapur-bangalore/",
+      "Page Date": "June 8, 2026",
+      "Last Updated": "10-Jun-2026",
+      "Main Image URL": "https://www.homznspace.com/wp-content/uploads/2025/01/Main-Elevation-Nambiar-District-25.jpg",
+      "Master Plan Image URL": "https://www.homznspace.com/wp-content/uploads/2025/01/Master-Plan-Nambiar-District-25.jpg"
+    },
+    "tags": [
+      "4 bhk",
+      "apartment township",
+      "dommasandra",
+      "muthanallur",
+      "sarjapur road"
+    ],
+    "heroTagline": "2, 2.5, 3, 3.5, 4 BHK in Muthanallur Cross, Off Sarjapur Road by Nambiar Builders.",
+    "cpVerdict": "Large mixed-use township, MIVAN construction, 4 units/floor, no shared walls, near Sarjapur Road employment belt and proposed metro.",
+    "idealFor": [
+      "2, 2.5, 3, 3.5, 4 BHK",
+      "Sarjapur Road / Muthanallur / Dommasandra",
+      "Apartment Township"
+    ],
+    "specialPros": [
+      {
+        "title": "Location fit",
+        "description": "Large mixed-use township, MIVAN construction, 4 units/floor, no shared walls, near Sarjapur Road employment belt and proposed metro.",
+        "proof": "CD Road, Dommasandra, Bengaluru, Karnataka 562125"
+      },
+      {
+        "title": "Project scale",
+        "description": "63 Acres in configuration; 100-acre township total mentioned with 796 Units in Phase 1 and 6 Towers.",
+        "proof": "Workbook Projects_Master"
+      },
+      {
+        "title": "Amenity depth",
+        "description": "Gym, large clubhouses, pool, indoor games, kids area, jogging/skate track, sports courts, amphitheatre, 5000+ trees, party areas, entertainment, health center, mall/tech space, yoga decks, pet parks.",
+        "proof": "15 amenities extracted"
+      }
+    ],
+    "locationInsights": [
+      {
+        "label": "Micro-market",
+        "value": "Sarjapur Road / Muthanallur / Dommasandra",
+        "note": "Compare commute, civic maturity, and competing supply before visit."
+      },
+      {
+        "label": "Address",
+        "value": "Muthanallur Cross, Off Sarjapur Road",
+        "note": "CD Road, Dommasandra, Bengaluru, Karnataka 562125"
+      },
+      {
+        "label": "Concern to check",
+        "value": "Traffic / civic checks",
+        "note": "Traffic bottlenecks at Electronic City, Sarjapur Road, Dommasandra and Jigani-Bommasandra; distance from CBD/North Bangalore."
+      }
+    ],
+    "marketInsights": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 1.70 Cr onwards",
+        "note": "Rs. 1.70 Cr to Rs. 3.94 Cr onwards across 2 to 4.5 BHK variants."
+      },
+      {
+        "label": "Possession",
+        "value": "Dec 2028 onwards; Phase 1",
+        "note": "Verify phase-wise timeline and agreement terms."
+      },
+      {
+        "label": "RERA",
+        "value": "Verify with advisor",
+        "note": "Check phase-wise RERA details before booking."
+      }
+    ],
+    "floorPlans": [
+      {
+        "title": "2 BHK",
+        "configuration": "2 BHK",
+        "areaSqft": 1266,
+        "brochureUrl": "additional data/D25 Phase 2 Presenter 14.10.25 latest.pdf"
+      },
+      {
+        "title": "3 BHK + 2T",
+        "configuration": "3 BHK + 2T",
+        "areaSqft": 1498,
+        "brochureUrl": "additional data/D25 Phase 2 Presenter 14.10.25 latest.pdf"
+      },
+      {
+        "title": "3 BHK + 3T",
+        "configuration": "3 BHK + 3T",
+        "areaSqft": 1683,
+        "brochureUrl": "additional data/D25 Phase 2 Presenter 14.10.25 latest.pdf"
+      },
+      {
+        "title": "3 BHK + 3T + PR",
+        "configuration": "3 BHK + 3T + PR",
+        "areaSqft": 2043,
+        "brochureUrl": "additional data/D25 Phase 2 Presenter 14.10.25 latest.pdf"
+      },
+      {
+        "title": "3 BHK + 3T + PR",
+        "configuration": "3 BHK + 3T + PR",
+        "areaSqft": 2051,
+        "brochureUrl": "additional data/D25 Phase 2 Presenter 14.10.25 latest.pdf"
+      },
+      {
+        "title": "4 BHK + 4T + PR",
+        "configuration": "4 BHK + 4T + PR",
+        "areaSqft": 2583,
+        "brochureUrl": "additional data/D25 Phase 2 Presenter 14.10.25 latest.pdf"
+      },
+      {
+        "title": "4.5 BHK + 4T + PR",
+        "configuration": "4.5 BHK + 4T + PR",
+        "areaSqft": 2936,
+        "brochureUrl": "additional data/D25 Phase 2 Presenter 14.10.25 latest.pdf"
+      }
+    ],
+    "paymentPlan": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 1.70 Cr onwards",
+        "note": "Land/villa cost wording appears on page, legal, corpus, clubhouse, GST, maintenance, BWSSB/BESCOM."
+      },
+      {
+        "label": "Extras",
+        "value": "As applicable",
+        "note": "Premium location, franking, stamp duty and registration charges extra."
+      },
+      {
+        "label": "Possession",
+        "value": "Dec 2028 onwards; Phase 1",
+        "note": "Verify phase and tower-specific handover date."
+      }
+    ],
+    "leadMagnets": [
+      {
+        "title": "Get current price sheet",
+        "description": "Receive latest availability and unit-wise pricing for Nambiar District 25.",
+        "cta": "Send price sheet",
+        "type": "price-sheet"
+      },
+      {
+        "title": "Request brochure",
+        "description": "Get brochure/master-plan details and an advisor summary.",
+        "cta": "Send brochure",
+        "type": "brochure"
+      },
+      {
+        "title": "Plan a site visit",
+        "description": "Pick a visit window and questions to verify on-site.",
+        "cta": "Plan visit",
+        "type": "site-visit"
+      }
+    ],
+    "visitWindows": [
+      "Today evening",
+      "Tomorrow morning",
+      "Weekend guided visit"
+    ],
+    "priceHistoryNote": "Price and availability should be verified against current inventory, floor rise, phase, PLC, GST and registration charges.",
+    "searchText": "nambiar district 25 nambiar builders muthanallur cross, off sarjapur road sarjapur road / muthanallur / dommasandra 2, 2.5, 3, 3.5, 4 bhk gym, large clubhouses, pool, indoor games, kids area, jogging/skate track, sports courts, amphitheatre, 5000+ trees, party areas, entertainment, health center, mall/tech space, yoga decks, pet parks. gymnasium 3 lakh sq.ft clubhouses swimming pool indoor games zone kids play area/creche jogging/skate track sports courts open amphitheatre 5000+ tree landscaped greens multipurpose party areas entertainment zone health center 22+ acre mall & tech space aerobics/yoga decks pet parks 4 bhk apartment township dommasandra muthanallur sarjapur road"
+  },
+  {
+    "schemaVersion": "2026-06-11.project.v1",
+    "sourceId": "6",
+    "slug": "godrej-vanantara",
+    "title": "Godrej Vanantara",
+    "developerName": "Godrej Properties",
+    "category": "Apartment",
+    "listingType": "new-launch",
+    "propertyType": "apartment",
+    "city": "Bengaluru",
+    "locality": "Bannerghatta Road",
+    "microMarket": "Bannerghatta Road / Dinnepalya",
+    "address": "Dinnepalya Rd, Bannerghatta Road, Bengaluru, Karnataka 560083",
+    "sourceUrl": "https://www.homznspace.com/godrej-vanantara-bannerghatta-road-bangalore/",
+    "pageDate": "June 8, 2026",
+    "lastUpdated": "10-Jun-2026",
+    "views": 3191,
+    "commentCountShown": 1,
+    "projectStatus": "active",
+    "displayStatus": "May 2031 onwards; RERA approved",
+    "verified": true,
+    "featured": true,
+    "premium": true,
+    "reraNumber": "",
+    "reraApproved": true,
+    "configuration": "2, 3, 3.5, 4 BHK",
+    "unitSizeRange": "1200 to 2700 sq.ft",
+    "areaSqft": 1200,
+    "minAreaSqft": 1200,
+    "maxAreaSqft": 2700,
+    "bedrooms": 4,
+    "price": 15800000,
+    "minPrice": 15800000,
+    "maxPrice": 35600000,
+    "priceLabel": "Rs. 1.58 Cr onwards",
+    "priceRangeSummary": "Rs. 1.58 Cr to Rs. 3.56 Cr onwards across 2 to 4 BHK variants.",
+    "possessionStatus": "May 2031 onwards; RERA approved",
+    "furnishing": "Unfurnished",
+    "status": "May 2031 onwards; RERA approved",
+    "landArea": "33 Acres",
+    "unitCount": "2500+ Units",
+    "towerCount": "15 Towers",
+    "floorStructure": "3B + G + 32 Floors",
+    "openSpace": ">80% open spaces; lakes/green features in master plan.",
+    "clubhouse": "70,000 sq.ft clubhouse",
+    "costComponents": "Basic price, GST, clubhouse, car parking.",
+    "extras": "Maintenance, corpus, BWSSB/BESCOM, preferred location, franking, stamp duty and registration charges extra.",
+    "rating": 4.0,
+    "reviewCount": 2,
+    "description": "Gym, clubhouse, pools, indoor games, mini theater, jogging/skating, sports courts, activity/yoga, gardens, kids area/creche, party areas, co-working, guest rooms, spa/salon/health, retail.",
+    "shortDescription": "33+ acre campus near Greenwood School, NICE Road, Jigani, Bannerghatta National Park, Gottigere, Begur, E-City and JP Nagar; Godrej brand.",
+    "image": "https://www.homznspace.com/wp-content/uploads/2026/05/godrej-vanantara-bannerghatta-ph-homz-n-space.webp",
+    "heroImage": "https://www.homznspace.com/wp-content/uploads/2026/05/godrej-vanantara-bannerghatta-ph-homz-n-space.webp",
+    "gallery": [
+      "https://www.homznspace.com/wp-content/uploads/2026/05/godrej-vanantara-bannerghatta-ph-homz-n-space.webp",
+      "https://www.homznspace.com/wp-content/uploads/2026/05/master-plan-godrej-vanantara-bannerghatta.webp"
+    ],
+    "masterPlanImage": "https://www.homznspace.com/wp-content/uploads/2026/05/master-plan-godrej-vanantara-bannerghatta.webp",
+    "amenities": [
+      "Gymnasium",
+      "70,000 sq.ft Clubhouse",
+      "Swimming Pools",
+      "Indoor Games Zones",
+      "Mini Theater",
+      "Jogging/Skating Track",
+      "Multiple Sports Courts",
+      "Activities/Yoga Areas",
+      "Landscaped Gardens",
+      "Kids Play Area/Creche",
+      "Multipurpose Party Areas",
+      "Co-working Spaces",
+      "Guest Rooms",
+      "Spa/Salon/Health Club",
+      "Premium Retail Stores"
+    ],
+    "amenitiesSummary": "Gym, clubhouse, pools, indoor games, mini theater, jogging/skating, sports courts, activity/yoga, gardens, kids area/creche, party areas, co-working, guest rooms, spa/salon/health, retail.",
+    "nearbyLandmarks": [
+      "33+ acre campus near Greenwood School, NICE Road, Jigani, Bannerghatta National Park, Gottigere, Begur, E-City",
+      "JP Nagar",
+      "Godrej brand"
+    ],
+    "investmentHighlights": [
+      "33+ acre campus near Greenwood School, NICE Road, Jigani, Bannerghatta National Park, Gottigere, Begur, E-City",
+      "JP Nagar",
+      "Godrej brand"
+    ],
+    "expertPositives": "33+ acre campus near Greenwood School, NICE Road, Jigani, Bannerghatta National Park, Gottigere, Begur, E-City and JP Nagar; Godrej brand.",
+    "expertConcerns": "Traffic bottlenecks at Gottigere, JP Nagar, Electronic City, Kanakapura Road and Hosur Road; civic amenities developing.",
+    "builderSnapshot": "Godrej Properties page summary highlights innovation, sustainability and a large multi-city development footprint.",
+    "builderTrackRecord": {
+      "ongoing": "47",
+      "upcoming": "3",
+      "completed": "21"
+    },
+    "notesConflicts": "Specifications section says 3 basement + ground + 54 stories, while configuration table says 3B + G + 32 floors.",
+    "unitVariants": [
+      {
+        "type": "2 BHK",
+        "sizeSqft": "1200 to 1300",
+        "priceLabel": "Rs. 1.58-1.71 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1200,
+        "maxAreaSqft": 1300,
+        "price": 15800000
+      },
+      {
+        "type": "3 BHK + 2T",
+        "sizeSqft": "1444 to 1680",
+        "priceLabel": "Rs. 1.90-2.21 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1444,
+        "maxAreaSqft": 1680,
+        "price": 19000000
+      },
+      {
+        "type": "3 BHK + 3T",
+        "sizeSqft": "1900 to 1980",
+        "priceLabel": "Rs. 2.50-2.61 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1900,
+        "maxAreaSqft": 1980,
+        "price": 25000000
+      },
+      {
+        "type": "3.5 BHK",
+        "sizeSqft": "2100",
+        "priceLabel": "Rs. 2.77 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2100,
+        "maxAreaSqft": 2100,
+        "price": 27700000
+      },
+      {
+        "type": "4 BHK",
+        "sizeSqft": "2700",
+        "priceLabel": "Rs. 3.56 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2700,
+        "maxAreaSqft": 2700,
+        "price": 35600000
+      }
+    ],
+    "specifications": [
+      {
+        "section": "Structure",
+        "description": "Seismic superstructure with concrete masonry."
+      },
+      {
+        "section": "Flooring",
+        "description": "Vitrified living/dining/kitchen/bedrooms; anti-skid ceramic baths/balconies."
+      },
+      {
+        "section": "Doors & Windows",
+        "description": "8 ft main pre-moulded flush door, 7 ft internal doors; UPVC sliding windows."
+      },
+      {
+        "section": "Plumbing",
+        "description": "Reputed sanitary/CP fittings; rainwater systems."
+      },
+      {
+        "section": "Security",
+        "description": "Compound wall, security, video door, intercom and lifts."
+      },
+      {
+        "section": "Electrical",
+        "description": "Modular switches, copper wiring, common power backup and provisional unit backup."
+      }
+    ],
+    "contentSections": [
+      {
+        "section": "More About / Positioning",
+        "summary": "Gym, clubhouse, pools, indoor games, mini theater, jogging/skating, sports courts, activity/yoga, gardens, kids area/creche, party areas, co-working, guest rooms, spa/salon/health, retail.",
+        "sourceUrl": "https://www.homznspace.com/godrej-vanantara-bannerghatta-road-bangalore/"
+      },
+      {
+        "section": "Location Highlights",
+        "summary": "33+ acre campus near Greenwood School, NICE Road, Jigani, Bannerghatta National Park, Gottigere, Begur, E-City and JP Nagar; Godrej brand.",
+        "sourceUrl": "https://www.homznspace.com/godrej-vanantara-bannerghatta-road-bangalore/"
+      },
+      {
+        "section": "Concerns / Cautions",
+        "summary": "Traffic bottlenecks at Gottigere, JP Nagar, Electronic City, Kanakapura Road and Hosur Road; civic amenities developing.",
+        "sourceUrl": "https://www.homznspace.com/godrej-vanantara-bannerghatta-road-bangalore/"
+      },
+      {
+        "section": "Builder Snapshot",
+        "summary": "Godrej Properties page summary highlights innovation, sustainability and a large multi-city development footprint.",
+        "sourceUrl": "https://www.homznspace.com/godrej-vanantara-bannerghatta-road-bangalore/"
+      },
+      {
+        "section": "Notes / Data Conflicts",
+        "summary": "Specifications section says 3 basement + ground + 54 stories, while configuration table says 3B + G + 32 floors.",
+        "sourceUrl": "https://www.homznspace.com/godrej-vanantara-bannerghatta-road-bangalore/"
+      }
+    ],
+    "assets": [
+      {
+        "type": "Main project image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2026/05/godrej-vanantara-bannerghatta-ph-homz-n-space.webp",
+        "note": "https://www.homznspace.com/godrej-vanantara-bannerghatta-road-bangalore/"
+      },
+      {
+        "type": "Master plan image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2026/05/master-plan-godrej-vanantara-bannerghatta.webp",
+        "note": "https://www.homznspace.com/godrej-vanantara-bannerghatta-road-bangalore/"
+      },
+      {
+        "type": "Source page / photos / maps",
+        "url": "https://www.homznspace.com/godrej-vanantara-bannerghatta-road-bangalore/",
+        "note": "https://www.homznspace.com/godrej-vanantara-bannerghatta-road-bangalore/"
+      }
+    ],
+    "pdfDocuments": [
+      {
+        "Project Name": "Godrej Vanantara",
+        "Document Type": "Brochure / PDF",
+        "Direct URL Found": "",
+        "Status / Note": "No explicit .pdf link exposed in the parsed page content inspected; page title mentions brochure/floor plan but direct PDFs appear lead-gated or not visible.",
+        "Source Page": "https://www.homznspace.com/godrej-vanantara-bannerghatta-road-bangalore/"
+      },
+      {
+        "Project Name": "Godrej Vanantara",
+        "Document Type": "Floor Plan / Master Plan",
+        "Direct URL Found": "https://www.homznspace.com/wp-content/uploads/2026/05/master-plan-godrej-vanantara-bannerghatta.webp",
+        "Status / Note": "Direct master-plan image captured where exposed; PDF not found.",
+        "Source Page": "https://www.homznspace.com/godrej-vanantara-bannerghatta-road-bangalore/"
+      }
+    ],
+    "localBrochure": {
+      "fileName": "",
+      "relativePath": "",
+      "pages": 0,
+      "extractStatus": "not-provided",
+      "textSample": "",
+      "highlights": []
+    },
+    "sourceIndex": {
+      "No": "6",
+      "Project Name": "Godrej Vanantara",
+      "Source URL": "https://www.homznspace.com/godrej-vanantara-bannerghatta-road-bangalore/",
+      "Page Date": "June 8, 2026",
+      "Last Updated": "10-Jun-2026",
+      "Main Image URL": "https://www.homznspace.com/wp-content/uploads/2026/05/godrej-vanantara-bannerghatta-ph-homz-n-space.webp",
+      "Master Plan Image URL": "https://www.homznspace.com/wp-content/uploads/2026/05/master-plan-godrej-vanantara-bannerghatta.webp"
+    },
+    "tags": [
+      "4 bhk",
+      "apartment",
+      "bannerghatta road",
+      "dinnepalya"
+    ],
+    "heroTagline": "2, 3, 3.5, 4 BHK in Bannerghatta Road by Godrej Properties.",
+    "cpVerdict": "33+ acre campus near Greenwood School, NICE Road, Jigani, Bannerghatta National Park, Gottigere, Begur, E-City and JP Nagar; Godrej brand.",
+    "idealFor": [
+      "2, 3, 3.5, 4 BHK",
+      "Bannerghatta Road / Dinnepalya",
+      "Apartment"
+    ],
+    "specialPros": [
+      {
+        "title": "Location fit",
+        "description": "33+ acre campus near Greenwood School, NICE Road, Jigani, Bannerghatta National Park, Gottigere, Begur, E-City and JP Nagar; Godrej brand.",
+        "proof": "Dinnepalya Rd, Bannerghatta Road, Bengaluru, Karnataka 560083"
+      },
+      {
+        "title": "Project scale",
+        "description": "33 Acres with 2500+ Units and 15 Towers.",
+        "proof": "Workbook Projects_Master"
+      },
+      {
+        "title": "Amenity depth",
+        "description": "Gym, clubhouse, pools, indoor games, mini theater, jogging/skating, sports courts, activity/yoga, gardens, kids area/creche, party areas, co-working, guest rooms, spa/salon/health, retail.",
+        "proof": "15 amenities extracted"
+      }
+    ],
+    "locationInsights": [
+      {
+        "label": "Micro-market",
+        "value": "Bannerghatta Road / Dinnepalya",
+        "note": "Compare commute, civic maturity, and competing supply before visit."
+      },
+      {
+        "label": "Address",
+        "value": "Bannerghatta Road",
+        "note": "Dinnepalya Rd, Bannerghatta Road, Bengaluru, Karnataka 560083"
+      },
+      {
+        "label": "Concern to check",
+        "value": "Traffic / civic checks",
+        "note": "Traffic bottlenecks at Gottigere, JP Nagar, Electronic City, Kanakapura Road and Hosur Road; civic amenities developing."
+      }
+    ],
+    "marketInsights": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 1.58 Cr onwards",
+        "note": "Rs. 1.58 Cr to Rs. 3.56 Cr onwards across 2 to 4 BHK variants."
+      },
+      {
+        "label": "Possession",
+        "value": "May 2031 onwards; RERA approved",
+        "note": "Verify phase-wise timeline and agreement terms."
+      },
+      {
+        "label": "RERA",
+        "value": "Verify with advisor",
+        "note": "Check phase-wise RERA details before booking."
+      }
+    ],
+    "floorPlans": [
+      {
+        "title": "2 BHK",
+        "configuration": "2 BHK",
+        "areaSqft": 1200,
+        "brochureUrl": ""
+      },
+      {
+        "title": "3 BHK + 2T",
+        "configuration": "3 BHK + 2T",
+        "areaSqft": 1444,
+        "brochureUrl": ""
+      },
+      {
+        "title": "3 BHK + 3T",
+        "configuration": "3 BHK + 3T",
+        "areaSqft": 1900,
+        "brochureUrl": ""
+      },
+      {
+        "title": "3.5 BHK",
+        "configuration": "3.5 BHK",
+        "areaSqft": 2100,
+        "brochureUrl": ""
+      },
+      {
+        "title": "4 BHK",
+        "configuration": "4 BHK",
+        "areaSqft": 2700,
+        "brochureUrl": ""
+      }
+    ],
+    "paymentPlan": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 1.58 Cr onwards",
+        "note": "Basic price, GST, clubhouse, car parking."
+      },
+      {
+        "label": "Extras",
+        "value": "As applicable",
+        "note": "Maintenance, corpus, BWSSB/BESCOM, preferred location, franking, stamp duty and registration charges extra."
+      },
+      {
+        "label": "Possession",
+        "value": "May 2031 onwards; RERA approved",
+        "note": "Verify phase and tower-specific handover date."
+      }
+    ],
+    "leadMagnets": [
+      {
+        "title": "Get current price sheet",
+        "description": "Receive latest availability and unit-wise pricing for Godrej Vanantara.",
+        "cta": "Send price sheet",
+        "type": "price-sheet"
+      },
+      {
+        "title": "Request brochure",
+        "description": "Get brochure/master-plan details and an advisor summary.",
+        "cta": "Send brochure",
+        "type": "brochure"
+      },
+      {
+        "title": "Plan a site visit",
+        "description": "Pick a visit window and questions to verify on-site.",
+        "cta": "Plan visit",
+        "type": "site-visit"
+      }
+    ],
+    "visitWindows": [
+      "Today evening",
+      "Tomorrow morning",
+      "Weekend guided visit"
+    ],
+    "priceHistoryNote": "Price and availability should be verified against current inventory, floor rise, phase, PLC, GST and registration charges.",
+    "searchText": "godrej vanantara godrej properties bannerghatta road bannerghatta road / dinnepalya 2, 3, 3.5, 4 bhk gym, clubhouse, pools, indoor games, mini theater, jogging/skating, sports courts, activity/yoga, gardens, kids area/creche, party areas, co-working, guest rooms, spa/salon/health, retail. gymnasium 70,000 sq.ft clubhouse swimming pools indoor games zones mini theater jogging/skating track multiple sports courts activities/yoga areas landscaped gardens kids play area/creche multipurpose party areas co-working spaces guest rooms spa/salon/health club premium retail stores 4 bhk apartment bannerghatta road dinnepalya"
+  },
+  {
+    "schemaVersion": "2026-06-11.project.v1",
+    "sourceId": "7",
+    "slug": "poulomi-florique",
+    "title": "Poulomi Florique",
+    "developerName": "Poulomi",
+    "category": "Apartment",
+    "listingType": "new-launch",
+    "propertyType": "apartment",
+    "city": "Bengaluru",
+    "locality": "Poulomi Estate, Off Thanisandra Road",
+    "microMarket": "Thanisandra / Kannuru / Bhartiya City belt",
+    "address": "3JQW+66M, Kannuru, Bengaluru, Karnataka 560064",
+    "sourceUrl": "https://www.homznspace.com/poulomi-florique-thanisandra-north-bangalore/",
+    "pageDate": "June 8, 2026",
+    "lastUpdated": "10-Jun-2026",
+    "views": 3926,
+    "commentCountShown": 3,
+    "projectStatus": "active",
+    "displayStatus": "2030 onwards; tentative",
+    "verified": true,
+    "featured": false,
+    "premium": true,
+    "reraNumber": "",
+    "reraApproved": false,
+    "configuration": "3, 3.5 BHK",
+    "unitSizeRange": "1585 to 2740 sq.ft",
+    "areaSqft": 1585,
+    "minAreaSqft": 1585,
+    "maxAreaSqft": 2740,
+    "bedrooms": 3,
+    "price": 19400000,
+    "minPrice": 19400000,
+    "maxPrice": 33700000,
+    "priceLabel": "Rs. 1.94 Cr onwards",
+    "priceRangeSummary": "Rs. 1.94 Cr to Rs. 3.37 Cr onwards across 3 and 3.5 BHK variants.",
+    "possessionStatus": "2030 onwards; tentative",
+    "furnishing": "Unfurnished",
+    "status": "2030 onwards; tentative",
+    "landArea": "8.66 Acres",
+    "unitCount": "765 Units",
+    "towerCount": "4 Towers",
+    "floorStructure": "2B + G + 27 Floors",
+    "openSpace": ">85% open spaces; IGBC Platinum precertification mentioned in expert section.",
+    "clubhouse": "52,900 sq.ft clubhouse; page summary also mentions 37,800 sq.ft clubhouse + 27,000 sq.ft sports zone.",
+    "costComponents": "Basic price, car parking, clubhouse, GST, maintenance deposit, BWSSB/BESCOM, PLC.",
+    "extras": "Franking, stamp duty and registration charges extra.",
+    "rating": 3.8,
+    "reviewCount": 5,
+    "description": "Gym, clubhouse, pool/lounge, indoor games, mini theatre, jogging/cycling, sports courts, retail, gardens, kids area/creche, spa/health, party area.",
+    "shortDescription": "No common walls, vaastu, 10 ft ceiling, IGBC Platinum precert, large clubhouse; proximity to Manyata, Jakkur, Hebbal, Kogilu, ORR and Bhartiya City.",
+    "image": "https://www.homznspace.com/wp-content/uploads/2026/03/Elevation-Main-Poulomi-Florique.jpg",
+    "heroImage": "https://www.homznspace.com/wp-content/uploads/2026/03/Elevation-Main-Poulomi-Florique.jpg",
+    "gallery": [
+      "https://www.homznspace.com/wp-content/uploads/2026/03/Elevation-Main-Poulomi-Florique.jpg",
+      "https://www.homznspace.com/wp-content/uploads/2026/03/Master-Plan-Poulomi-Florique.jpg"
+    ],
+    "masterPlanImage": "https://www.homznspace.com/wp-content/uploads/2026/03/Master-Plan-Poulomi-Florique.jpg",
+    "amenities": [
+      "Gymnasium",
+      "52,900 sq.ft Clubhouse",
+      "Swimming Pool/Lounge",
+      "Indoor Games Zone",
+      "Mini Theatre",
+      "Jogging/Cycling Track",
+      "Multiple Sports Courts",
+      "Retail Spaces",
+      "Landscaped Gardens",
+      "Kids Play Area/Creche",
+      "Spa & Health Center",
+      "Multipurpose Party Area"
+    ],
+    "amenitiesSummary": "Gym, clubhouse, pool/lounge, indoor games, mini theatre, jogging/cycling, sports courts, retail, gardens, kids area/creche, spa/health, party area.",
+    "nearbyLandmarks": [
+      "No common walls, vaastu, 10 ft ceiling, IGBC Platinum precert, large clubhouse",
+      "proximity to Manyata, Jakkur, Hebbal, Kogilu, ORR",
+      "Bhartiya City"
+    ],
+    "investmentHighlights": [
+      "No common walls, vaastu, 10 ft ceiling, IGBC Platinum precert, large clubhouse",
+      "proximity to Manyata, Jakkur, Hebbal, Kogilu, ORR",
+      "Bhartiya City"
+    ],
+    "expertPositives": "No common walls, vaastu, 10 ft ceiling, IGBC Platinum precert, large clubhouse; proximity to Manyata, Jakkur, Hebbal, Kogilu, ORR and Bhartiya City.",
+    "expertConcerns": "Traffic bottlenecks and access road development mentioned.",
+    "builderSnapshot": "Poulomi established in 2005 with EPC/infrastructure background and Telangana presence.",
+    "builderTrackRecord": {
+      "ongoing": "",
+      "upcoming": "",
+      "completed": ""
+    },
+    "notesConflicts": "Page summary mentions 2.5 BHK too, but configuration/unit table starts from 3 BHK. Clubhouse size differs between summary and amenity section.",
+    "unitVariants": [
+      {
+        "type": "3 BHK + 2T East",
+        "sizeSqft": "1585",
+        "priceLabel": "Rs. 1.94 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1585,
+        "maxAreaSqft": 1585,
+        "price": 19400000
+      },
+      {
+        "type": "3 BHK + 3T West",
+        "sizeSqft": "1780",
+        "priceLabel": "Rs. 2.18 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1780,
+        "maxAreaSqft": 1780,
+        "price": 21800000
+      },
+      {
+        "type": "3 BHK + 3T East",
+        "sizeSqft": "1830",
+        "priceLabel": "Rs. 2.24 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1830,
+        "maxAreaSqft": 1830,
+        "price": 22400000
+      },
+      {
+        "type": "3 BHK + 3T West",
+        "sizeSqft": "1830",
+        "priceLabel": "Rs. 2.24 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1830,
+        "maxAreaSqft": 1830,
+        "price": 22400000
+      },
+      {
+        "type": "3 BHK + 3T West",
+        "sizeSqft": "1890",
+        "priceLabel": "Rs. 2.34 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1890,
+        "maxAreaSqft": 1890,
+        "price": 23400000
+      },
+      {
+        "type": "3 BHK + 3T East",
+        "sizeSqft": "1905",
+        "priceLabel": "Rs. 2.35 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1905,
+        "maxAreaSqft": 1905,
+        "price": 23500000
+      },
+      {
+        "type": "3 BHK + 3T West",
+        "sizeSqft": "2000",
+        "priceLabel": "Rs. 2.47 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2000,
+        "maxAreaSqft": 2000,
+        "price": 24700000
+      },
+      {
+        "type": "3 BHK + 3T East",
+        "sizeSqft": "2030",
+        "priceLabel": "Rs. 2.50 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2030,
+        "maxAreaSqft": 2030,
+        "price": 25000000
+      },
+      {
+        "type": "3 BHK + Maid East",
+        "sizeSqft": "2210",
+        "priceLabel": "Rs. 2.72 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2210,
+        "maxAreaSqft": 2210,
+        "price": 27200000
+      },
+      {
+        "type": "3 BHK + Maid West",
+        "sizeSqft": "2380",
+        "priceLabel": "Rs. 2.93 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2380,
+        "maxAreaSqft": 2380,
+        "price": 29300000
+      },
+      {
+        "type": "3 BHK + Maid East",
+        "sizeSqft": "2535",
+        "priceLabel": "Rs. 3.12 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2535,
+        "maxAreaSqft": 2535,
+        "price": 31200000
+      },
+      {
+        "type": "3.5 BHK + Maid West",
+        "sizeSqft": "2740",
+        "priceLabel": "Rs. 3.37 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2740,
+        "maxAreaSqft": 2740,
+        "price": 33700000
+      }
+    ],
+    "specifications": [
+      {
+        "section": "Structure",
+        "description": "RCC structural shear wall system."
+      },
+      {
+        "section": "Flooring",
+        "description": "Vitrified 800x1600 in living/home office/dining/kitchen/pooja; 600x1200 in bedrooms; anti-skid vitrified in toilets/balcony/utility."
+      },
+      {
+        "section": "Doors & Windows",
+        "description": "8 ft main and internal doors; UPVC windows."
+      },
+      {
+        "section": "Plumbing",
+        "description": "CP/sanitary fittings and hand shower; rainwater systems."
+      },
+      {
+        "section": "Security",
+        "description": "Passenger/service lifts, security, intercom and CCTV."
+      },
+      {
+        "section": "Electrical",
+        "description": "BESCOM, modular switches, copper wiring and 100% DG acoustic backup."
+      }
+    ],
+    "contentSections": [
+      {
+        "section": "More About / Positioning",
+        "summary": "Gym, clubhouse, pool/lounge, indoor games, mini theatre, jogging/cycling, sports courts, retail, gardens, kids area/creche, spa/health, party area.",
+        "sourceUrl": "https://www.homznspace.com/poulomi-florique-thanisandra-north-bangalore/"
+      },
+      {
+        "section": "Location Highlights",
+        "summary": "No common walls, vaastu, 10 ft ceiling, IGBC Platinum precert, large clubhouse; proximity to Manyata, Jakkur, Hebbal, Kogilu, ORR and Bhartiya City.",
+        "sourceUrl": "https://www.homznspace.com/poulomi-florique-thanisandra-north-bangalore/"
+      },
+      {
+        "section": "Concerns / Cautions",
+        "summary": "Traffic bottlenecks and access road development mentioned.",
+        "sourceUrl": "https://www.homznspace.com/poulomi-florique-thanisandra-north-bangalore/"
+      },
+      {
+        "section": "Builder Snapshot",
+        "summary": "Poulomi established in 2005 with EPC/infrastructure background and Telangana presence.",
+        "sourceUrl": "https://www.homznspace.com/poulomi-florique-thanisandra-north-bangalore/"
+      },
+      {
+        "section": "Notes / Data Conflicts",
+        "summary": "Page summary mentions 2.5 BHK too, but configuration/unit table starts from 3 BHK. Clubhouse size differs between summary and amenity section.",
+        "sourceUrl": "https://www.homznspace.com/poulomi-florique-thanisandra-north-bangalore/"
+      }
+    ],
+    "assets": [
+      {
+        "type": "Main project image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2026/03/Elevation-Main-Poulomi-Florique.jpg",
+        "note": "https://www.homznspace.com/poulomi-florique-thanisandra-north-bangalore/"
+      },
+      {
+        "type": "Master plan image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2026/03/Master-Plan-Poulomi-Florique.jpg",
+        "note": "https://www.homznspace.com/poulomi-florique-thanisandra-north-bangalore/"
+      },
+      {
+        "type": "Source page / photos / maps",
+        "url": "https://www.homznspace.com/poulomi-florique-thanisandra-north-bangalore/",
+        "note": "https://www.homznspace.com/poulomi-florique-thanisandra-north-bangalore/"
+      }
+    ],
+    "pdfDocuments": [
+      {
+        "Project Name": "Poulomi Florique",
+        "Document Type": "Brochure / PDF",
+        "Direct URL Found": "",
+        "Status / Note": "No explicit .pdf link exposed in the parsed page content inspected; page title mentions brochure/floor plan but direct PDFs appear lead-gated or not visible.",
+        "Source Page": "https://www.homznspace.com/poulomi-florique-thanisandra-north-bangalore/"
+      },
+      {
+        "Project Name": "Poulomi Florique",
+        "Document Type": "Floor Plan / Master Plan",
+        "Direct URL Found": "https://www.homznspace.com/wp-content/uploads/2026/03/Master-Plan-Poulomi-Florique.jpg",
+        "Status / Note": "Direct master-plan image captured where exposed; PDF not found.",
+        "Source Page": "https://www.homznspace.com/poulomi-florique-thanisandra-north-bangalore/"
+      }
+    ],
+    "localBrochure": {
+      "fileName": "Poulomi Florique brochure.pdf",
+      "relativePath": "additional data/Poulomi Florique brochure.pdf",
+      "pages": 18,
+      "extractStatus": "text-extracted",
+      "textSample": "A masterplan carefully designed for diverse rhythms of daily living, with everything from quiet corners for reflection to dedicated areas for connection, recreation, and gathering. TO LIVE HERE IS TO REDISCOVER BALANCE, EVERY SINGLE DAY. 01. Clubhouse 02. Event Plaza 03. Event Lawn 04. Amphitheatre Space 05. Arrival Garden 06. Clubhouse Plaza 07. Guardhouse 08. Palm Island 09. Bus Shelter 10. Futsal Court 11. Basketball Court 12. Tennis Court 13. Cricket Pitch 14. Pickleball Court 15. Artwork Bench 16. Fitness Corner 17. Lobby Plaza 18. Bicycle Parking 19. Lobby Garden 20. Adventurous Playground 21. Children's Play Area 22. Sit-out Deck 23. Changing Room 24. Fountain Plaza & Aquatic Pond 25. Pool Deck 26. Pool Pavilion 27. Kids' Pool 28. Bubbling Pool 29. Jacuzzi Pool 30. 25M Lap Pool 31. Central Artwork 32. Leisure Lawn 33. Leisure Deck 34. Flower Parterre 35. Butterfly Garden 36. Pergola with Creepers 37. Roller Skate Rink 38. Gathering Courtyard 39. Ginger and Herb Garden 40. Pet Garden with Walking Track 41. Fragrant Garden 42. Pebble Garden 43. Elderly Garden with Reflexology All square footages mentioned in the masterplan indicate super built-up area. 8.66 ACRES Designed for ",
+      "highlights": [
+        "DESIGNED FOR WATER SECuRITY UNIVERSAL DESIGN FOR ALL GENERATIONS VEHICLE-FREE ELEVATED PODIUM UNINTERRUPTED LIFESTYLE WITH 100% DG BACKUP PRIVATE PARTY DECK ON THE TERRACE 100% VASTU COMPLIANT RESIDENCES GRAND 8 FEET HIGH DOORS FAMILY & FORMAL LIVING SPACES IN",
+        "WHERE ENERGY FINDS ITS SPACE FUTSAL COURT PICKLEBALL COURT BASKETBALL COURT TENNIS COURT CRICKET PITCH 27,500 SQFT EXCLuSIVE SPORTS AND WELLNESS ZONE WHERE MOMENTS TURN INTO MEMORIES WHERE SILENCE HOLDS YOU STILL MULTIPURPOSE HALL PARTY LOUNGE CO-WORKING SPACE",
+        "AMENITIES CRECHE INDOOR GAMES AREA AUDIO-VISUAL ROOM Outside of your home lies numerous thoughtfully- planned spaces where neighbours become friends, celebrations find their stage, and you experience refined living in the company of others."
+      ]
+    },
+    "sourceIndex": {
+      "No": "7",
+      "Project Name": "Poulomi Florique",
+      "Source URL": "https://www.homznspace.com/poulomi-florique-thanisandra-north-bangalore/",
+      "Page Date": "June 8, 2026",
+      "Last Updated": "10-Jun-2026",
+      "Main Image URL": "https://www.homznspace.com/wp-content/uploads/2026/03/Elevation-Main-Poulomi-Florique.jpg",
+      "Master Plan Image URL": "https://www.homznspace.com/wp-content/uploads/2026/03/Master-Plan-Poulomi-Florique.jpg"
+    },
+    "tags": [
+      "3.5 bhk",
+      "apartment",
+      "bhartiya city belt",
+      "kannuru",
+      "thanisandra"
+    ],
+    "heroTagline": "3, 3.5 BHK in Poulomi Estate, Off Thanisandra Road by Poulomi.",
+    "cpVerdict": "No common walls, vaastu, 10 ft ceiling, IGBC Platinum precert, large clubhouse; proximity to Manyata, Jakkur, Hebbal, Kogilu, ORR and Bhartiya City.",
+    "idealFor": [
+      "3, 3.5 BHK",
+      "Thanisandra / Kannuru / Bhartiya City belt",
+      "Apartment"
+    ],
+    "specialPros": [
+      {
+        "title": "Location fit",
+        "description": "No common walls, vaastu, 10 ft ceiling, IGBC Platinum precert, large clubhouse; proximity to Manyata, Jakkur, Hebbal, Kogilu, ORR and Bhartiya City.",
+        "proof": "3JQW+66M, Kannuru, Bengaluru, Karnataka 560064"
+      },
+      {
+        "title": "Project scale",
+        "description": "8.66 Acres with 765 Units and 4 Towers.",
+        "proof": "Workbook Projects_Master"
+      },
+      {
+        "title": "Amenity depth",
+        "description": "Gym, clubhouse, pool/lounge, indoor games, mini theatre, jogging/cycling, sports courts, retail, gardens, kids area/creche, spa/health, party area.",
+        "proof": "12 amenities extracted"
+      }
+    ],
+    "locationInsights": [
+      {
+        "label": "Micro-market",
+        "value": "Thanisandra / Kannuru / Bhartiya City belt",
+        "note": "Compare commute, civic maturity, and competing supply before visit."
+      },
+      {
+        "label": "Address",
+        "value": "Poulomi Estate, Off Thanisandra Road",
+        "note": "3JQW+66M, Kannuru, Bengaluru, Karnataka 560064"
+      },
+      {
+        "label": "Concern to check",
+        "value": "Traffic / civic checks",
+        "note": "Traffic bottlenecks and access road development mentioned."
+      }
+    ],
+    "marketInsights": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 1.94 Cr onwards",
+        "note": "Rs. 1.94 Cr to Rs. 3.37 Cr onwards across 3 and 3.5 BHK variants."
+      },
+      {
+        "label": "Possession",
+        "value": "2030 onwards; tentative",
+        "note": "Verify phase-wise timeline and agreement terms."
+      },
+      {
+        "label": "RERA",
+        "value": "Verify with advisor",
+        "note": "Check phase-wise RERA details before booking."
+      }
+    ],
+    "floorPlans": [
+      {
+        "title": "3 BHK + 2T East",
+        "configuration": "3 BHK + 2T East",
+        "areaSqft": 1585,
+        "brochureUrl": "additional data/Poulomi Florique brochure.pdf"
+      },
+      {
+        "title": "3 BHK + 3T West",
+        "configuration": "3 BHK + 3T West",
+        "areaSqft": 1780,
+        "brochureUrl": "additional data/Poulomi Florique brochure.pdf"
+      },
+      {
+        "title": "3 BHK + 3T East",
+        "configuration": "3 BHK + 3T East",
+        "areaSqft": 1830,
+        "brochureUrl": "additional data/Poulomi Florique brochure.pdf"
+      },
+      {
+        "title": "3 BHK + 3T West",
+        "configuration": "3 BHK + 3T West",
+        "areaSqft": 1830,
+        "brochureUrl": "additional data/Poulomi Florique brochure.pdf"
+      },
+      {
+        "title": "3 BHK + 3T West",
+        "configuration": "3 BHK + 3T West",
+        "areaSqft": 1890,
+        "brochureUrl": "additional data/Poulomi Florique brochure.pdf"
+      },
+      {
+        "title": "3 BHK + 3T East",
+        "configuration": "3 BHK + 3T East",
+        "areaSqft": 1905,
+        "brochureUrl": "additional data/Poulomi Florique brochure.pdf"
+      },
+      {
+        "title": "3 BHK + 3T West",
+        "configuration": "3 BHK + 3T West",
+        "areaSqft": 2000,
+        "brochureUrl": "additional data/Poulomi Florique brochure.pdf"
+      },
+      {
+        "title": "3 BHK + 3T East",
+        "configuration": "3 BHK + 3T East",
+        "areaSqft": 2030,
+        "brochureUrl": "additional data/Poulomi Florique brochure.pdf"
+      }
+    ],
+    "paymentPlan": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 1.94 Cr onwards",
+        "note": "Basic price, car parking, clubhouse, GST, maintenance deposit, BWSSB/BESCOM, PLC."
+      },
+      {
+        "label": "Extras",
+        "value": "As applicable",
+        "note": "Franking, stamp duty and registration charges extra."
+      },
+      {
+        "label": "Possession",
+        "value": "2030 onwards; tentative",
+        "note": "Verify phase and tower-specific handover date."
+      }
+    ],
+    "leadMagnets": [
+      {
+        "title": "Get current price sheet",
+        "description": "Receive latest availability and unit-wise pricing for Poulomi Florique.",
+        "cta": "Send price sheet",
+        "type": "price-sheet"
+      },
+      {
+        "title": "Request brochure",
+        "description": "Get brochure/master-plan details and an advisor summary.",
+        "cta": "Send brochure",
+        "type": "brochure"
+      },
+      {
+        "title": "Plan a site visit",
+        "description": "Pick a visit window and questions to verify on-site.",
+        "cta": "Plan visit",
+        "type": "site-visit"
+      }
+    ],
+    "visitWindows": [
+      "Today evening",
+      "Tomorrow morning",
+      "Weekend guided visit"
+    ],
+    "priceHistoryNote": "Price and availability should be verified against current inventory, floor rise, phase, PLC, GST and registration charges.",
+    "searchText": "poulomi florique poulomi poulomi estate, off thanisandra road thanisandra / kannuru / bhartiya city belt 3, 3.5 bhk gym, clubhouse, pool/lounge, indoor games, mini theatre, jogging/cycling, sports courts, retail, gardens, kids area/creche, spa/health, party area. gymnasium 52,900 sq.ft clubhouse swimming pool/lounge indoor games zone mini theatre jogging/cycling track multiple sports courts retail spaces landscaped gardens kids play area/creche spa & health center multipurpose party area 3.5 bhk apartment bhartiya city belt kannuru thanisandra"
+  },
+  {
+    "schemaVersion": "2026-06-11.project.v1",
+    "sourceId": "8",
+    "slug": "sobha-one-world",
+    "title": "Sobha One World",
+    "developerName": "Sobha Limited",
+    "category": "Apartment Township",
+    "listingType": "new-launch",
+    "propertyType": "apartment",
+    "city": "Bengaluru",
+    "locality": "Greater Whitefield, Hoskote",
+    "microMarket": "Greater Whitefield / Hoskote / Old Madras Road",
+    "address": "3Q5C+6M Sobha One World, Greater Whitefield, Old Madras Rd, Bengaluru, Amanidoddakere, Karnataka 562114",
+    "sourceUrl": "https://www.homznspace.com/sobha-one-world-whitefield-hoskote-bangalore/",
+    "pageDate": "June 11, 2026",
+    "lastUpdated": "11-Jun-2026",
+    "views": 43,
+    "commentCountShown": 0,
+    "projectStatus": "active",
+    "displayStatus": "Multiple phases: 2032-2033 by wings",
+    "verified": true,
+    "featured": false,
+    "premium": true,
+    "reraNumber": "",
+    "reraApproved": false,
+    "configuration": "1, 2, 3, 4 BHK",
+    "unitSizeRange": "734 to 2415 sq.ft",
+    "areaSqft": 734,
+    "minAreaSqft": 734,
+    "maxAreaSqft": 2415,
+    "bedrooms": 4,
+    "price": 11200000,
+    "minPrice": 11200000,
+    "maxPrice": 38600000,
+    "priceLabel": "Rs. 1.12 Cr onwards",
+    "priceRangeSummary": "Rs. 1.12 Cr to Rs. 3.86 Cr onwards across 1 to 4 BHK variants.",
+    "possessionStatus": "Multiple phases: 2032-2033 by wings",
+    "furnishing": "Unfurnished",
+    "status": "Multiple phases: 2032-2033 by wings",
+    "landArea": "48 Acres",
+    "unitCount": "3484 Apartments",
+    "towerCount": "14 Wings",
+    "floorStructure": "3B + G + P + 45/46 Floors",
+    "openSpace": ">70% open space, lake views and large landscaped zones.",
+    "clubhouse": "1.2 lakh sq.ft clubhouse",
+    "costComponents": "Basic price, clubhouse, car parking, maintenance, GST, corpus, infrastructure.",
+    "extras": "Preferred location, franking, stamp duty and registration charges extra.",
+    "rating": 4.0,
+    "reviewCount": 1,
+    "description": "Gymnasiums, clubhouse, pools, indoor games, G+1 retail high street, jogging/cycling, sports courts, yoga/activity, landscaped gardens, kids areas, commercial block, party areas, health clubs, mini theatres, business center.",
+    "shortDescription": "Large 48-acre township with 3484 apartments, 14 high-rise wings, retail/commercial, Sobha brand, OMR/Hoskote/Whitefield growth corridor.",
+    "image": "https://www.homznspace.com/wp-content/uploads/2026/06/main-view-sobha-oneworld-hoskote.webp",
+    "heroImage": "https://www.homznspace.com/wp-content/uploads/2026/06/main-view-sobha-oneworld-hoskote.webp",
+    "gallery": [
+      "https://www.homznspace.com/wp-content/uploads/2026/06/main-view-sobha-oneworld-hoskote.webp",
+      "https://www.homznspace.com/wp-content/uploads/2026/06/master-plan-sobha-oneworld-hoskote.webp"
+    ],
+    "masterPlanImage": "https://www.homznspace.com/wp-content/uploads/2026/06/master-plan-sobha-oneworld-hoskote.webp",
+    "amenities": [
+      "Gymnasiums",
+      "1.2 Lakh sq.ft Clubhouse",
+      "Swimming Pools",
+      "Indoor Games Zones",
+      "G+1 Retail High Street",
+      "Jogging/Cycling Tracks",
+      "Multiple Sports Courts",
+      "Activity/Yoga Zones",
+      "Landscaped Gardens",
+      "Kids Play Areas/Creche",
+      "Commercial Block",
+      "Multiple Party Areas",
+      "Health Clubs",
+      "Entertainment/Mini Theaters",
+      "Business Center"
+    ],
+    "amenitiesSummary": "Gymnasiums, clubhouse, pools, indoor games, G+1 retail high street, jogging/cycling, sports courts, yoga/activity, landscaped gardens, kids areas, commercial block, party areas, health clubs, mini theatres, business center.",
+    "nearbyLandmarks": [
+      "Large 48-acre township with 3484 apartments, 14 high-rise wings, retail/commercial, Sobha brand, OMR/Hoskote/Whitefield growth corridor"
+    ],
+    "investmentHighlights": [
+      "Large 48-acre township with 3484 apartments, 14 high-rise wings, retail/commercial, Sobha brand, OMR/Hoskote/Whitefield growth corridor"
+    ],
+    "expertPositives": "Large 48-acre township with 3484 apartments, 14 high-rise wings, retail/commercial, Sobha brand, OMR/Hoskote/Whitefield growth corridor.",
+    "expertConcerns": "Civic amenities and traffic bottlenecks mentioned in expert section.",
+    "builderSnapshot": "Sobha founded in 1995; page notes large national project footprint and in-house development capabilities.",
+    "builderTrackRecord": {
+      "ongoing": "38",
+      "upcoming": "4",
+      "completed": "118"
+    },
+    "notesConflicts": "Specifications mention 3 basement + ground + 54 stories, while configuration table says 45/46 floors.",
+    "unitVariants": [
+      {
+        "type": "1 BHK",
+        "sizeSqft": "734",
+        "priceLabel": "Rs. 1.12 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 734,
+        "maxAreaSqft": 734,
+        "price": 11200000
+      },
+      {
+        "type": "2 BHK Lux",
+        "sizeSqft": "1063",
+        "priceLabel": "Rs. 1.63 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1063,
+        "maxAreaSqft": 1063,
+        "price": 16299999
+      },
+      {
+        "type": "2 BHK Grande",
+        "sizeSqft": "1204",
+        "priceLabel": "Rs. 1.85 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1204,
+        "maxAreaSqft": 1204,
+        "price": 18500000
+      },
+      {
+        "type": "3 BHK Lux",
+        "sizeSqft": "1510",
+        "priceLabel": "Rs. 2.34 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1510,
+        "maxAreaSqft": 1510,
+        "price": 23400000
+      },
+      {
+        "type": "3 BHK Grande",
+        "sizeSqft": "1735 to 1838",
+        "priceLabel": "Rs. 2.81 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 1735,
+        "maxAreaSqft": 1838,
+        "price": 28100000
+      },
+      {
+        "type": "4 BHK Luxe",
+        "sizeSqft": "2096",
+        "priceLabel": "Rs. 3.33 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2096,
+        "maxAreaSqft": 2096,
+        "price": 33300000
+      },
+      {
+        "type": "4 BHK Grande",
+        "sizeSqft": "2415",
+        "priceLabel": "Rs. 3.86 Cr onwards",
+        "priceBasis": "Approx. price",
+        "minAreaSqft": 2415,
+        "maxAreaSqft": 2415,
+        "price": 38600000
+      }
+    ],
+    "specifications": [
+      {
+        "section": "Structure",
+        "description": "RCC framed structure; specifications mention 3 basement + ground + 54 stories."
+      },
+      {
+        "section": "Flooring",
+        "description": "Vitrified/ceramic flooring in foyer/living/dining/bedrooms; ceramic bathroom/kitchen flooring."
+      },
+      {
+        "section": "Doors & Windows",
+        "description": "Timber doors; UPVC aluminium glazed windows."
+      },
+      {
+        "section": "Plumbing",
+        "description": "Sanitary/chromium fittings and rainwater systems."
+      },
+      {
+        "section": "Security",
+        "description": "4 elevators per wing, compound wall, CCTV."
+      },
+      {
+        "section": "Electrical",
+        "description": "BESCOM up to 5kW, switches/copper wiring/ELCB/MCB, standby apartment and 100% common backup."
+      }
+    ],
+    "contentSections": [
+      {
+        "section": "More About / Positioning",
+        "summary": "Gymnasiums, clubhouse, pools, indoor games, G+1 retail high street, jogging/cycling, sports courts, yoga/activity, landscaped gardens, kids areas, commercial block, party areas, health clubs, mini theatres, business center.",
+        "sourceUrl": "https://www.homznspace.com/sobha-one-world-whitefield-hoskote-bangalore/"
+      },
+      {
+        "section": "Location Highlights",
+        "summary": "Large 48-acre township with 3484 apartments, 14 high-rise wings, retail/commercial, Sobha brand, OMR/Hoskote/Whitefield growth corridor.",
+        "sourceUrl": "https://www.homznspace.com/sobha-one-world-whitefield-hoskote-bangalore/"
+      },
+      {
+        "section": "Concerns / Cautions",
+        "summary": "Civic amenities and traffic bottlenecks mentioned in expert section.",
+        "sourceUrl": "https://www.homznspace.com/sobha-one-world-whitefield-hoskote-bangalore/"
+      },
+      {
+        "section": "Builder Snapshot",
+        "summary": "Sobha founded in 1995; page notes large national project footprint and in-house development capabilities.",
+        "sourceUrl": "https://www.homznspace.com/sobha-one-world-whitefield-hoskote-bangalore/"
+      },
+      {
+        "section": "Notes / Data Conflicts",
+        "summary": "Specifications mention 3 basement + ground + 54 stories, while configuration table says 45/46 floors.",
+        "sourceUrl": "https://www.homznspace.com/sobha-one-world-whitefield-hoskote-bangalore/"
+      }
+    ],
+    "assets": [
+      {
+        "type": "Main project image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2026/06/main-view-sobha-oneworld-hoskote.webp",
+        "note": "https://www.homznspace.com/sobha-one-world-whitefield-hoskote-bangalore/"
+      },
+      {
+        "type": "Master plan image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2026/06/master-plan-sobha-oneworld-hoskote.webp",
+        "note": "https://www.homznspace.com/sobha-one-world-whitefield-hoskote-bangalore/"
+      },
+      {
+        "type": "Source page / photos / maps",
+        "url": "https://www.homznspace.com/sobha-one-world-whitefield-hoskote-bangalore/",
+        "note": "https://www.homznspace.com/sobha-one-world-whitefield-hoskote-bangalore/"
+      }
+    ],
+    "pdfDocuments": [
+      {
+        "Project Name": "Sobha One World",
+        "Document Type": "Brochure / PDF",
+        "Direct URL Found": "",
+        "Status / Note": "No explicit .pdf link exposed in the parsed page content inspected; page title mentions brochure/floor plan but direct PDFs appear lead-gated or not visible.",
+        "Source Page": "https://www.homznspace.com/sobha-one-world-whitefield-hoskote-bangalore/"
+      },
+      {
+        "Project Name": "Sobha One World",
+        "Document Type": "Floor Plan / Master Plan",
+        "Direct URL Found": "https://www.homznspace.com/wp-content/uploads/2026/06/master-plan-sobha-oneworld-hoskote.webp",
+        "Status / Note": "Direct master-plan image captured where exposed; PDF not found.",
+        "Source Page": "https://www.homznspace.com/sobha-one-world-whitefield-hoskote-bangalore/"
+      }
+    ],
+    "localBrochure": {
+      "fileName": "SOBHA OneWorld - Sales Event Deck_v1_For Reference Only_NEW.pdf",
+      "relativePath": "additional data/SOBHA OneWorld - Sales Event Deck_v1_For Reference Only_NEW.pdf",
+      "pages": 52,
+      "extractStatus": "text-extracted",
+      "textSample": "The Location. Greater Whitefield. The City's Easter Arch of Tomorrow. Greater Whitefield. The City's Easter Arch of Tomorrow. The Neighbourhood The Future-ready Horizon. The Bengaluru Business Corridor Upcoming Satellite Town Ring Road 43-km Purple Line Bangalore-Chennai Expressway",
+      "highlights": [
+        "The Bengaluru Business Corridor Upcoming Satellite Town Ring Road 43-km Purple Line Bangalore-Chennai Expressway"
+      ]
+    },
+    "sourceIndex": {
+      "No": "8",
+      "Project Name": "Sobha One World",
+      "Source URL": "https://www.homznspace.com/sobha-one-world-whitefield-hoskote-bangalore/",
+      "Page Date": "June 11, 2026",
+      "Last Updated": "11-Jun-2026",
+      "Main Image URL": "https://www.homznspace.com/wp-content/uploads/2026/06/main-view-sobha-oneworld-hoskote.webp",
+      "Master Plan Image URL": "https://www.homznspace.com/wp-content/uploads/2026/06/master-plan-sobha-oneworld-hoskote.webp"
+    },
+    "tags": [
+      "4 bhk",
+      "apartment township",
+      "greater whitefield",
+      "hoskote",
+      "old madras road"
+    ],
+    "heroTagline": "1, 2, 3, 4 BHK in Greater Whitefield, Hoskote by Sobha Limited.",
+    "cpVerdict": "Large 48-acre township with 3484 apartments, 14 high-rise wings, retail/commercial, Sobha brand, OMR/Hoskote/Whitefield growth corridor.",
+    "idealFor": [
+      "1, 2, 3, 4 BHK",
+      "Greater Whitefield / Hoskote / Old Madras Road",
+      "Apartment Township"
+    ],
+    "specialPros": [
+      {
+        "title": "Location fit",
+        "description": "Large 48-acre township with 3484 apartments, 14 high-rise wings, retail/commercial, Sobha brand, OMR/Hoskote/Whitefield growth corridor.",
+        "proof": "3Q5C+6M Sobha One World, Greater Whitefield, Old Madras Rd, Bengaluru, Amanidoddakere, Karnataka 562114"
+      },
+      {
+        "title": "Project scale",
+        "description": "48 Acres with 3484 Apartments and 14 Wings.",
+        "proof": "Workbook Projects_Master"
+      },
+      {
+        "title": "Amenity depth",
+        "description": "Gymnasiums, clubhouse, pools, indoor games, G+1 retail high street, jogging/cycling, sports courts, yoga/activity, landscaped gardens, kids areas, commercial block, party areas, health clubs, mini theatres, business center.",
+        "proof": "15 amenities extracted"
+      }
+    ],
+    "locationInsights": [
+      {
+        "label": "Micro-market",
+        "value": "Greater Whitefield / Hoskote / Old Madras Road",
+        "note": "Compare commute, civic maturity, and competing supply before visit."
+      },
+      {
+        "label": "Address",
+        "value": "Greater Whitefield, Hoskote",
+        "note": "3Q5C+6M Sobha One World, Greater Whitefield, Old Madras Rd, Bengaluru, Amanidoddakere, Karnataka 562114"
+      },
+      {
+        "label": "Concern to check",
+        "value": "Traffic / civic checks",
+        "note": "Civic amenities and traffic bottlenecks mentioned in expert section."
+      }
+    ],
+    "marketInsights": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 1.12 Cr onwards",
+        "note": "Rs. 1.12 Cr to Rs. 3.86 Cr onwards across 1 to 4 BHK variants."
+      },
+      {
+        "label": "Possession",
+        "value": "Multiple phases: 2032-2033 by wings",
+        "note": "Verify phase-wise timeline and agreement terms."
+      },
+      {
+        "label": "RERA",
+        "value": "Verify with advisor",
+        "note": "Check phase-wise RERA details before booking."
+      }
+    ],
+    "floorPlans": [
+      {
+        "title": "1 BHK",
+        "configuration": "1 BHK",
+        "areaSqft": 734,
+        "brochureUrl": "additional data/SOBHA OneWorld - Sales Event Deck_v1_For Reference Only_NEW.pdf"
+      },
+      {
+        "title": "2 BHK Lux",
+        "configuration": "2 BHK Lux",
+        "areaSqft": 1063,
+        "brochureUrl": "additional data/SOBHA OneWorld - Sales Event Deck_v1_For Reference Only_NEW.pdf"
+      },
+      {
+        "title": "2 BHK Grande",
+        "configuration": "2 BHK Grande",
+        "areaSqft": 1204,
+        "brochureUrl": "additional data/SOBHA OneWorld - Sales Event Deck_v1_For Reference Only_NEW.pdf"
+      },
+      {
+        "title": "3 BHK Lux",
+        "configuration": "3 BHK Lux",
+        "areaSqft": 1510,
+        "brochureUrl": "additional data/SOBHA OneWorld - Sales Event Deck_v1_For Reference Only_NEW.pdf"
+      },
+      {
+        "title": "3 BHK Grande",
+        "configuration": "3 BHK Grande",
+        "areaSqft": 1735,
+        "brochureUrl": "additional data/SOBHA OneWorld - Sales Event Deck_v1_For Reference Only_NEW.pdf"
+      },
+      {
+        "title": "4 BHK Luxe",
+        "configuration": "4 BHK Luxe",
+        "areaSqft": 2096,
+        "brochureUrl": "additional data/SOBHA OneWorld - Sales Event Deck_v1_For Reference Only_NEW.pdf"
+      },
+      {
+        "title": "4 BHK Grande",
+        "configuration": "4 BHK Grande",
+        "areaSqft": 2415,
+        "brochureUrl": "additional data/SOBHA OneWorld - Sales Event Deck_v1_For Reference Only_NEW.pdf"
+      }
+    ],
+    "paymentPlan": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 1.12 Cr onwards",
+        "note": "Basic price, clubhouse, car parking, maintenance, GST, corpus, infrastructure."
+      },
+      {
+        "label": "Extras",
+        "value": "As applicable",
+        "note": "Preferred location, franking, stamp duty and registration charges extra."
+      },
+      {
+        "label": "Possession",
+        "value": "Multiple phases: 2032-2033 by wings",
+        "note": "Verify phase and tower-specific handover date."
+      }
+    ],
+    "leadMagnets": [
+      {
+        "title": "Get current price sheet",
+        "description": "Receive latest availability and unit-wise pricing for Sobha One World.",
+        "cta": "Send price sheet",
+        "type": "price-sheet"
+      },
+      {
+        "title": "Request brochure",
+        "description": "Get brochure/master-plan details and an advisor summary.",
+        "cta": "Send brochure",
+        "type": "brochure"
+      },
+      {
+        "title": "Plan a site visit",
+        "description": "Pick a visit window and questions to verify on-site.",
+        "cta": "Plan visit",
+        "type": "site-visit"
+      }
+    ],
+    "visitWindows": [
+      "Today evening",
+      "Tomorrow morning",
+      "Weekend guided visit"
+    ],
+    "priceHistoryNote": "Price and availability should be verified against current inventory, floor rise, phase, PLC, GST and registration charges.",
+    "searchText": "sobha one world sobha limited greater whitefield, hoskote greater whitefield / hoskote / old madras road 1, 2, 3, 4 bhk gymnasiums, clubhouse, pools, indoor games, g+1 retail high street, jogging/cycling, sports courts, yoga/activity, landscaped gardens, kids areas, commercial block, party areas, health clubs, mini theatres, business center. gymnasiums 1.2 lakh sq.ft clubhouse swimming pools indoor games zones g+1 retail high street jogging/cycling tracks multiple sports courts activity/yoga zones landscaped gardens kids play areas/creche commercial block multiple party areas health clubs entertainment/mini theaters business center 4 bhk apartment township greater whitefield hoskote old madras road"
+  },
+  {
+    "schemaVersion": "2026-06-11.project.v1",
+    "sourceId": "9",
+    "slug": "sumadhura-panorama-plots",
+    "title": "Sumadhura Panorama Plots",
+    "developerName": "Sumadhura Group",
+    "category": "Plot",
+    "listingType": "new-launch",
+    "propertyType": "plot",
+    "city": "Bengaluru",
+    "locality": "Devanahalli, off Bellary Road",
+    "microMarket": "Devanahalli / Bellary Road / Airport Corridor",
+    "address": "44/4, Devanahalli, Sanne Amanikere, Karnataka 562110",
+    "sourceUrl": "https://www.homznspace.com/sumadhura-panorama-plots-in-devanahalli-bangalore/",
+    "pageDate": "June 8, 2026",
+    "lastUpdated": "10-Jun-2026",
+    "views": 9333,
+    "commentCountShown": 2,
+    "projectStatus": "active",
+    "displayStatus": "Dec 2027 onwards",
+    "verified": true,
+    "featured": false,
+    "premium": false,
+    "reraNumber": "",
+    "reraApproved": false,
+    "configuration": "1200 to 2400 sq.ft plots",
+    "unitSizeRange": "1200 to 7014 sq.ft by price table",
+    "areaSqft": 1200,
+    "minAreaSqft": 1200,
+    "maxAreaSqft": 7014,
+    "bedrooms": null,
+    "price": 10300000,
+    "minPrice": 10300000,
+    "maxPrice": 21000000,
+    "priceLabel": "Rs. 1.03 Cr onwards",
+    "priceRangeSummary": "Phase 2 plots 1200-2400 sq.ft from Rs. 1.03 Cr; Phase 1 plots 2400-7014 sq.ft from Rs. 2.10 Cr.",
+    "possessionStatus": "Dec 2027 onwards",
+    "furnishing": "Unfurnished",
+    "status": "Dec 2027 onwards",
+    "landArea": "40+ Acres in configuration; master plan image/table refers to 49 acres",
+    "unitCount": "440 Units",
+    "towerCount": "N.A.",
+    "floorStructure": "Rows N.A.",
+    "openSpace": ">10 acres open spaces; landscaped parks and avenue plantations.",
+    "clubhouse": "45,000 sq.ft clubhouse",
+    "costComponents": "Basic price, GST, legal, clubhouse, maintenance deposit, BWSSB/BESCOM.",
+    "extras": "Preferred location, franking, stamp duty and registration charges extra.",
+    "rating": 4.1,
+    "reviewCount": 15,
+    "description": "Landscaped gardens, activity area, jogging track, kids play area, commercial/retail spaces, party area.",
+    "shortDescription": "Strategic Devanahalli/Bellary Road location near airport, IVC Road, NH44 and SEZ; Sumadhura brand.",
+    "image": "https://www.homznspace.com/wp-content/uploads/2025/02/Main-Entrance-Sumadhura-Panorama-Plots.jpg",
+    "heroImage": "https://www.homznspace.com/wp-content/uploads/2025/02/Main-Entrance-Sumadhura-Panorama-Plots.jpg",
+    "gallery": [
+      "https://www.homznspace.com/wp-content/uploads/2025/02/Main-Entrance-Sumadhura-Panorama-Plots.jpg",
+      "https://www.homznspace.com/wp-content/uploads/2025/02/Master-Plan-Sumadhura-Panorama-Plots.jpg"
+    ],
+    "masterPlanImage": "https://www.homznspace.com/wp-content/uploads/2025/02/Master-Plan-Sumadhura-Panorama-Plots.jpg",
+    "amenities": [
+      "Landscaped Gardens",
+      "Activity Area",
+      "Jogging Track",
+      "Kids Play Area",
+      "Commercial/Retail Spaces",
+      "Party Area"
+    ],
+    "amenitiesSummary": "Landscaped gardens, activity area, jogging track, kids play area, commercial/retail spaces, party area.",
+    "nearbyLandmarks": [
+      "Strategic Devanahalli/Bellary Road location near airport, IVC Road, NH44",
+      "SEZ",
+      "Sumadhura brand"
+    ],
+    "investmentHighlights": [
+      "Strategic Devanahalli/Bellary Road location near airport, IVC Road, NH44",
+      "SEZ",
+      "Sumadhura brand"
+    ],
+    "expertPositives": "Strategic Devanahalli/Bellary Road location near airport, IVC Road, NH44 and SEZ; Sumadhura brand.",
+    "expertConcerns": "Public amenities in the corridor still developing.",
+    "builderSnapshot": "Sumadhura Group expanded from residential into commercial, co-living and plotted development; page mentions 45+ delivered projects.",
+    "builderTrackRecord": {
+      "ongoing": "11",
+      "upcoming": "1",
+      "completed": "5"
+    },
+    "notesConflicts": "Price table starts Phase 2 at Rs. 1.03 Cr; FAQ says 1200 sq.ft plot starts at Rs. 1.10 Cr. Configuration says 40+ acres/440 units; master plan image/table indicates 49 acres and 539 total plotted count.",
+    "unitVariants": [
+      {
+        "type": "Plots Phase 2",
+        "sizeSqft": "1200 to 2400",
+        "priceLabel": "Rs. 1.03 Cr onwards",
+        "priceBasis": "Approx. all-inclusive price",
+        "minAreaSqft": 1200,
+        "maxAreaSqft": 2400,
+        "price": 10300000
+      },
+      {
+        "type": "Plots Phase 1",
+        "sizeSqft": "2400 to 7014",
+        "priceLabel": "Rs. 2.10 Cr onwards",
+        "priceBasis": "Approx. all-inclusive price",
+        "minAreaSqft": 2400,
+        "maxAreaSqft": 7014,
+        "price": 21000000
+      }
+    ],
+    "specifications": [
+      {
+        "section": "Infrastructure",
+        "description": "18m, 12m and 9m wide internal asphalt roads; pavements and curbs/pavers."
+      },
+      {
+        "section": "Security",
+        "description": "Grand entrance portal, security kiosk, 24/7 security with boom barriers, compound wall."
+      },
+      {
+        "section": "Green Features",
+        "description": "Landscaped parks/open spaces with lighting; avenue plantations and curated parks."
+      },
+      {
+        "section": "Energy & Power",
+        "description": "Underground fibre optic provision for data/voice/power; energy-efficient street lights."
+      },
+      {
+        "section": "Plumbing & Water Conservation",
+        "description": "Irrigation network, water/sewerage lines terminated in plots, underground UPVC water supply."
+      }
+    ],
+    "contentSections": [
+      {
+        "section": "More About / Positioning",
+        "summary": "Landscaped gardens, activity area, jogging track, kids play area, commercial/retail spaces, party area.",
+        "sourceUrl": "https://www.homznspace.com/sumadhura-panorama-plots-in-devanahalli-bangalore/"
+      },
+      {
+        "section": "Location Highlights",
+        "summary": "Strategic Devanahalli/Bellary Road location near airport, IVC Road, NH44 and SEZ; Sumadhura brand.",
+        "sourceUrl": "https://www.homznspace.com/sumadhura-panorama-plots-in-devanahalli-bangalore/"
+      },
+      {
+        "section": "Concerns / Cautions",
+        "summary": "Public amenities in the corridor still developing.",
+        "sourceUrl": "https://www.homznspace.com/sumadhura-panorama-plots-in-devanahalli-bangalore/"
+      },
+      {
+        "section": "Builder Snapshot",
+        "summary": "Sumadhura Group expanded from residential into commercial, co-living and plotted development; page mentions 45+ delivered projects.",
+        "sourceUrl": "https://www.homznspace.com/sumadhura-panorama-plots-in-devanahalli-bangalore/"
+      },
+      {
+        "section": "Notes / Data Conflicts",
+        "summary": "Price table starts Phase 2 at Rs. 1.03 Cr; FAQ says 1200 sq.ft plot starts at Rs. 1.10 Cr. Configuration says 40+ acres/440 units; master plan image/table indicates 49 acres and 539 total plotted count.",
+        "sourceUrl": "https://www.homznspace.com/sumadhura-panorama-plots-in-devanahalli-bangalore/"
+      }
+    ],
+    "assets": [
+      {
+        "type": "Main project image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2025/02/Main-Entrance-Sumadhura-Panorama-Plots.jpg",
+        "note": "https://www.homznspace.com/sumadhura-panorama-plots-in-devanahalli-bangalore/"
+      },
+      {
+        "type": "Master plan image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2025/02/Master-Plan-Sumadhura-Panorama-Plots.jpg",
+        "note": "https://www.homznspace.com/sumadhura-panorama-plots-in-devanahalli-bangalore/"
+      },
+      {
+        "type": "Source page / photos / maps",
+        "url": "https://www.homznspace.com/sumadhura-panorama-plots-in-devanahalli-bangalore/",
+        "note": "https://www.homznspace.com/sumadhura-panorama-plots-in-devanahalli-bangalore/"
+      }
+    ],
+    "pdfDocuments": [
+      {
+        "Project Name": "Sumadhura Panorama Plots",
+        "Document Type": "Brochure / PDF",
+        "Direct URL Found": "",
+        "Status / Note": "No explicit .pdf link exposed in the parsed page content inspected; page title mentions brochure/floor plan but direct PDFs appear lead-gated or not visible.",
+        "Source Page": "https://www.homznspace.com/sumadhura-panorama-plots-in-devanahalli-bangalore/"
+      },
+      {
+        "Project Name": "Sumadhura Panorama Plots",
+        "Document Type": "Floor Plan / Master Plan",
+        "Direct URL Found": "https://www.homznspace.com/wp-content/uploads/2025/02/Master-Plan-Sumadhura-Panorama-Plots.jpg",
+        "Status / Note": "Direct master-plan image captured where exposed; PDF not found.",
+        "Source Page": "https://www.homznspace.com/sumadhura-panorama-plots-in-devanahalli-bangalore/"
+      }
+    ],
+    "localBrochure": {
+      "fileName": "",
+      "relativePath": "",
+      "pages": 0,
+      "extractStatus": "not-provided",
+      "textSample": "",
+      "highlights": []
+    },
+    "sourceIndex": {
+      "No": "9",
+      "Project Name": "Sumadhura Panorama Plots",
+      "Source URL": "https://www.homznspace.com/sumadhura-panorama-plots-in-devanahalli-bangalore/",
+      "Page Date": "June 8, 2026",
+      "Last Updated": "10-Jun-2026",
+      "Main Image URL": "https://www.homznspace.com/wp-content/uploads/2025/02/Main-Entrance-Sumadhura-Panorama-Plots.jpg",
+      "Master Plan Image URL": "https://www.homznspace.com/wp-content/uploads/2025/02/Master-Plan-Sumadhura-Panorama-Plots.jpg"
+    },
+    "tags": [
+      "airport corridor",
+      "bellary road",
+      "devanahalli",
+      "plot"
+    ],
+    "heroTagline": "1200 to 2400 sq.ft plots in Devanahalli, off Bellary Road by Sumadhura Group.",
+    "cpVerdict": "Strategic Devanahalli/Bellary Road location near airport, IVC Road, NH44 and SEZ; Sumadhura brand.",
+    "idealFor": [
+      "1200 to 2400 sq.ft plots",
+      "Devanahalli / Bellary Road / Airport Corridor",
+      "Plot"
+    ],
+    "specialPros": [
+      {
+        "title": "Location fit",
+        "description": "Strategic Devanahalli/Bellary Road location near airport, IVC Road, NH44 and SEZ; Sumadhura brand.",
+        "proof": "44/4, Devanahalli, Sanne Amanikere, Karnataka 562110"
+      },
+      {
+        "title": "Project scale",
+        "description": "40+ Acres in configuration; master plan image/table refers to 49 acres with 440 Units and N.A..",
+        "proof": "Workbook Projects_Master"
+      },
+      {
+        "title": "Amenity depth",
+        "description": "Landscaped gardens, activity area, jogging track, kids play area, commercial/retail spaces, party area.",
+        "proof": "6 amenities extracted"
+      }
+    ],
+    "locationInsights": [
+      {
+        "label": "Micro-market",
+        "value": "Devanahalli / Bellary Road / Airport Corridor",
+        "note": "Compare commute, civic maturity, and competing supply before visit."
+      },
+      {
+        "label": "Address",
+        "value": "Devanahalli, off Bellary Road",
+        "note": "44/4, Devanahalli, Sanne Amanikere, Karnataka 562110"
+      },
+      {
+        "label": "Concern to check",
+        "value": "Traffic / civic checks",
+        "note": "Public amenities in the corridor still developing."
+      }
+    ],
+    "marketInsights": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 1.03 Cr onwards",
+        "note": "Phase 2 plots 1200-2400 sq.ft from Rs. 1.03 Cr; Phase 1 plots 2400-7014 sq.ft from Rs. 2.10 Cr."
+      },
+      {
+        "label": "Possession",
+        "value": "Dec 2027 onwards",
+        "note": "Verify phase-wise timeline and agreement terms."
+      },
+      {
+        "label": "RERA",
+        "value": "Verify with advisor",
+        "note": "Check phase-wise RERA details before booking."
+      }
+    ],
+    "floorPlans": [
+      {
+        "title": "Plots Phase 2",
+        "configuration": "Plots Phase 2",
+        "areaSqft": 1200,
+        "brochureUrl": ""
+      },
+      {
+        "title": "Plots Phase 1",
+        "configuration": "Plots Phase 1",
+        "areaSqft": 2400,
+        "brochureUrl": ""
+      }
+    ],
+    "paymentPlan": [
+      {
+        "label": "Starting price",
+        "value": "Rs. 1.03 Cr onwards",
+        "note": "Basic price, GST, legal, clubhouse, maintenance deposit, BWSSB/BESCOM."
+      },
+      {
+        "label": "Extras",
+        "value": "As applicable",
+        "note": "Preferred location, franking, stamp duty and registration charges extra."
+      },
+      {
+        "label": "Possession",
+        "value": "Dec 2027 onwards",
+        "note": "Verify phase and tower-specific handover date."
+      }
+    ],
+    "leadMagnets": [
+      {
+        "title": "Get current price sheet",
+        "description": "Receive latest availability and unit-wise pricing for Sumadhura Panorama Plots.",
+        "cta": "Send price sheet",
+        "type": "price-sheet"
+      },
+      {
+        "title": "Request brochure",
+        "description": "Get brochure/master-plan details and an advisor summary.",
+        "cta": "Send brochure",
+        "type": "brochure"
+      },
+      {
+        "title": "Plan a site visit",
+        "description": "Pick a visit window and questions to verify on-site.",
+        "cta": "Plan visit",
+        "type": "site-visit"
+      }
+    ],
+    "visitWindows": [
+      "Today evening",
+      "Tomorrow morning",
+      "Weekend guided visit"
+    ],
+    "priceHistoryNote": "Price and availability should be verified against current inventory, floor rise, phase, PLC, GST and registration charges.",
+    "searchText": "sumadhura panorama plots sumadhura group devanahalli, off bellary road devanahalli / bellary road / airport corridor 1200 to 2400 sq.ft plots landscaped gardens, activity area, jogging track, kids play area, commercial/retail spaces, party area. landscaped gardens activity area jogging track kids play area commercial/retail spaces party area airport corridor bellary road devanahalli plot"
+  },
+  {
+    "schemaVersion": "2026-06-11.project.v1",
+    "sourceId": "10",
+    "slug": "brigade-oasis-phase-3",
+    "title": "Brigade Oasis Phase 3",
+    "developerName": "Brigade Group",
+    "category": "Plot",
+    "listingType": "new-launch",
+    "propertyType": "plot",
+    "city": "Bengaluru",
+    "locality": "Devanahalli, Doddaballapura Road",
+    "microMarket": "Devanahalli / Doddaballapura Road",
+    "address": "NH648, Lakshmipura, Devanahalli, Karnataka 562110",
+    "sourceUrl": "https://www.homznspace.com/brigade-oasis-phase-3-plots-devanahalli-bangalore/",
+    "pageDate": "June 8, 2026",
+    "lastUpdated": "10-Jun-2026",
+    "views": 11564,
+    "commentCountShown": 0,
+    "projectStatus": "active",
+    "displayStatus": "Jul 2025 onwards",
+    "verified": true,
+    "featured": false,
+    "premium": false,
+    "reraNumber": "",
+    "reraApproved": false,
+    "configuration": "1500-2400 sq.ft in configuration; price table also lists 1200 sq.ft / 30x40",
+    "unitSizeRange": "1200 to 2400+ sq.ft",
+    "areaSqft": 1200,
+    "minAreaSqft": 1200,
+    "maxAreaSqft": 2400,
+    "bedrooms": null,
+    "price": 0,
+    "minPrice": null,
+    "maxPrice": null,
+    "priceLabel": "Sold Out",
+    "priceRangeSummary": "All listed plot categories shown as SOLD OUT.",
+    "possessionStatus": "Jul 2025 onwards",
+    "furnishing": "Unfurnished",
+    "status": "Jul 2025 onwards",
+    "landArea": "40 Acres total",
+    "unitCount": "460 Plots",
+    "towerCount": "N.A.",
+    "floorStructure": "N.A.",
+    "openSpace": "Lush greens, 8 garden types/resort-style environment; avenue plantations.",
+    "clubhouse": "Clubhouse",
+    "costComponents": "",
+    "extras": "",
+    "rating": 3.2,
+    "reviewCount": 17,
+    "description": "Gym, clubhouse, swimming pool, indoor games room, banquet hall, jogging track, sports courts, kids play area, urban gardens.",
+    "shortDescription": "40-acre plotted development near Devanahalli, Doddaballapura Road, airport corridor, SEZ, BIA, IVC Road and Bellary Road.",
+    "image": "https://www.homznspace.com/wp-content/uploads/2024/01/Brigade-Oasis-Phase-3-Main.jpg",
+    "heroImage": "https://www.homznspace.com/wp-content/uploads/2024/01/Brigade-Oasis-Phase-3-Main.jpg",
+    "gallery": [
+      "https://www.homznspace.com/wp-content/uploads/2024/01/Brigade-Oasis-Phase-3-Main.jpg",
+      "https://www.homznspace.com/wp-content/uploads/2024/01/Master-Plan-Brigade-Oasis-Phase-3.jpg"
+    ],
+    "masterPlanImage": "https://www.homznspace.com/wp-content/uploads/2024/01/Master-Plan-Brigade-Oasis-Phase-3.jpg",
+    "amenities": [
+      "Gymnasium",
+      "Clubhouse",
+      "Swimming Pool",
+      "Indoor Games Room",
+      "Banquet Hall",
+      "Jogging Track",
+      "Sports Courts",
+      "Kids Play Area",
+      "Urban Gardens"
+    ],
+    "amenitiesSummary": "Gym, clubhouse, swimming pool, indoor games room, banquet hall, jogging track, sports courts, kids play area, urban gardens.",
+    "nearbyLandmarks": [
+      "40-acre plotted development near Devanahalli, Doddaballapura Road, airport corridor, SEZ, BIA, IVC Road",
+      "Bellary Road"
+    ],
+    "investmentHighlights": [
+      "40-acre plotted development near Devanahalli, Doddaballapura Road, airport corridor, SEZ, BIA, IVC Road",
+      "Bellary Road"
+    ],
+    "expertPositives": "40-acre plotted development near Devanahalli, Doddaballapura Road, airport corridor, SEZ, BIA, IVC Road and Bellary Road.",
+    "expertConcerns": "Public amenities developing; calm location can make access to CBD/South Bangalore tedious.",
+    "builderSnapshot": "Brigade Group began in 1986 and page notes 100+ buildings across cities plus CSR activity.",
+    "builderTrackRecord": {
+      "ongoing": "20",
+      "upcoming": "2",
+      "completed": "150"
+    },
+    "notesConflicts": "Configuration unit range says 1500-2400 sq.ft, but price table includes 30x40 / 1200 sq.ft categories.",
+    "unitVariants": [
+      {
+        "type": "30x40 Plot",
+        "sizeSqft": "1200",
+        "priceLabel": "SOLD OUT",
+        "priceBasis": "Availability",
+        "minAreaSqft": 1200,
+        "maxAreaSqft": 1200,
+        "price": 0
+      },
+      {
+        "type": "Garden Plots",
+        "sizeSqft": "Up to 1500",
+        "priceLabel": "SOLD OUT",
+        "priceBasis": "Availability",
+        "minAreaSqft": 1500,
+        "maxAreaSqft": 1500,
+        "price": 0
+      },
+      {
+        "type": "Garden Plots",
+        "sizeSqft": "1501 to 2399",
+        "priceLabel": "SOLD OUT",
+        "priceBasis": "Availability",
+        "minAreaSqft": 1501,
+        "maxAreaSqft": 2399,
+        "price": 0
+      },
+      {
+        "type": "Garden Plots",
+        "sizeSqft": "2401+",
+        "priceLabel": "SOLD OUT",
+        "priceBasis": "Availability",
+        "minAreaSqft": 2401,
+        "maxAreaSqft": 2401,
+        "price": 0
+      },
+      {
+        "type": "40x60 Plot",
+        "sizeSqft": "2400",
+        "priceLabel": "SOLD OUT",
+        "priceBasis": "Availability",
+        "minAreaSqft": 2400,
+        "maxAreaSqft": 2400,
+        "price": 0
+      }
+    ],
+    "specifications": [
+      {
+        "section": "Infrastructure",
+        "description": "12m internal asphalt roads, storm-water gutters, curbs and sidewalks."
+      },
+      {
+        "section": "Security",
+        "description": "24/7 security, RFID boom barriers, peripheral boundary and CCTV."
+      },
+      {
+        "section": "Green Features",
+        "description": "Project-wide gardens/landscape and avenue plantations."
+      },
+      {
+        "section": "Energy & Power",
+        "description": "100% DG backup for common services, underground power via feeder pillar, energy-efficient streetlights."
+      },
+      {
+        "section": "Plumbing & Water Conservation",
+        "description": "Underground sanitary lines to STP, piped water, water treatment/STP, overhead tanks and recharge pit rainwater harvesting."
+      }
+    ],
+    "contentSections": [
+      {
+        "section": "More About / Positioning",
+        "summary": "Gym, clubhouse, swimming pool, indoor games room, banquet hall, jogging track, sports courts, kids play area, urban gardens.",
+        "sourceUrl": "https://www.homznspace.com/brigade-oasis-phase-3-plots-devanahalli-bangalore/"
+      },
+      {
+        "section": "Location Highlights",
+        "summary": "40-acre plotted development near Devanahalli, Doddaballapura Road, airport corridor, SEZ, BIA, IVC Road and Bellary Road.",
+        "sourceUrl": "https://www.homznspace.com/brigade-oasis-phase-3-plots-devanahalli-bangalore/"
+      },
+      {
+        "section": "Concerns / Cautions",
+        "summary": "Public amenities developing; calm location can make access to CBD/South Bangalore tedious.",
+        "sourceUrl": "https://www.homznspace.com/brigade-oasis-phase-3-plots-devanahalli-bangalore/"
+      },
+      {
+        "section": "Builder Snapshot",
+        "summary": "Brigade Group began in 1986 and page notes 100+ buildings across cities plus CSR activity.",
+        "sourceUrl": "https://www.homznspace.com/brigade-oasis-phase-3-plots-devanahalli-bangalore/"
+      },
+      {
+        "section": "Notes / Data Conflicts",
+        "summary": "Configuration unit range says 1500-2400 sq.ft, but price table includes 30x40 / 1200 sq.ft categories.",
+        "sourceUrl": "https://www.homznspace.com/brigade-oasis-phase-3-plots-devanahalli-bangalore/"
+      }
+    ],
+    "assets": [
+      {
+        "type": "Main project image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2024/01/Brigade-Oasis-Phase-3-Main.jpg",
+        "note": "https://www.homznspace.com/brigade-oasis-phase-3-plots-devanahalli-bangalore/"
+      },
+      {
+        "type": "Master plan image",
+        "url": "https://www.homznspace.com/wp-content/uploads/2024/01/Master-Plan-Brigade-Oasis-Phase-3.jpg",
+        "note": "https://www.homznspace.com/brigade-oasis-phase-3-plots-devanahalli-bangalore/"
+      },
+      {
+        "type": "Source page / photos / maps",
+        "url": "https://www.homznspace.com/brigade-oasis-phase-3-plots-devanahalli-bangalore/",
+        "note": "https://www.homznspace.com/brigade-oasis-phase-3-plots-devanahalli-bangalore/"
+      }
+    ],
+    "pdfDocuments": [
+      {
+        "Project Name": "Brigade Oasis Phase 3",
+        "Document Type": "Brochure / PDF",
+        "Direct URL Found": "",
+        "Status / Note": "No explicit .pdf link exposed in the parsed page content inspected; page title mentions brochure/floor plan but direct PDFs appear lead-gated or not visible.",
+        "Source Page": "https://www.homznspace.com/brigade-oasis-phase-3-plots-devanahalli-bangalore/"
+      },
+      {
+        "Project Name": "Brigade Oasis Phase 3",
+        "Document Type": "Floor Plan / Master Plan",
+        "Direct URL Found": "https://www.homznspace.com/wp-content/uploads/2024/01/Master-Plan-Brigade-Oasis-Phase-3.jpg",
+        "Status / Note": "Direct master-plan image captured where exposed; PDF not found.",
+        "Source Page": "https://www.homznspace.com/brigade-oasis-phase-3-plots-devanahalli-bangalore/"
+      }
+    ],
+    "localBrochure": {
+      "fileName": "",
+      "relativePath": "",
+      "pages": 0,
+      "extractStatus": "not-provided",
+      "textSample": "",
+      "highlights": []
+    },
+    "sourceIndex": {
+      "No": "10",
+      "Project Name": "Brigade Oasis Phase 3",
+      "Source URL": "https://www.homznspace.com/brigade-oasis-phase-3-plots-devanahalli-bangalore/",
+      "Page Date": "June 8, 2026",
+      "Last Updated": "10-Jun-2026",
+      "Main Image URL": "https://www.homznspace.com/wp-content/uploads/2024/01/Brigade-Oasis-Phase-3-Main.jpg",
+      "Master Plan Image URL": "https://www.homznspace.com/wp-content/uploads/2024/01/Master-Plan-Brigade-Oasis-Phase-3.jpg"
+    },
+    "tags": [
+      "devanahalli",
+      "doddaballapura road",
+      "plot"
+    ],
+    "heroTagline": "1500-2400 sq.ft in configuration; price table also lists 1200 sq.ft / 30x40 in Devanahalli, Doddaballapura Road by Brigade Group.",
+    "cpVerdict": "40-acre plotted development near Devanahalli, Doddaballapura Road, airport corridor, SEZ, BIA, IVC Road and Bellary Road.",
+    "idealFor": [
+      "1500-2400 sq.ft in configuration; price table also lists 1200 sq.ft / 30x40",
+      "Devanahalli / Doddaballapura Road",
+      "Plot"
+    ],
+    "specialPros": [
+      {
+        "title": "Location fit",
+        "description": "40-acre plotted development near Devanahalli, Doddaballapura Road, airport corridor, SEZ, BIA, IVC Road and Bellary Road.",
+        "proof": "NH648, Lakshmipura, Devanahalli, Karnataka 562110"
+      },
+      {
+        "title": "Project scale",
+        "description": "40 Acres total with 460 Plots and N.A..",
+        "proof": "Workbook Projects_Master"
+      },
+      {
+        "title": "Amenity depth",
+        "description": "Gym, clubhouse, swimming pool, indoor games room, banquet hall, jogging track, sports courts, kids play area, urban gardens.",
+        "proof": "9 amenities extracted"
+      }
+    ],
+    "locationInsights": [
+      {
+        "label": "Micro-market",
+        "value": "Devanahalli / Doddaballapura Road",
+        "note": "Compare commute, civic maturity, and competing supply before visit."
+      },
+      {
+        "label": "Address",
+        "value": "Devanahalli, Doddaballapura Road",
+        "note": "NH648, Lakshmipura, Devanahalli, Karnataka 562110"
+      },
+      {
+        "label": "Concern to check",
+        "value": "Traffic / civic checks",
+        "note": "Public amenities developing; calm location can make access to CBD/South Bangalore tedious."
+      }
+    ],
+    "marketInsights": [
+      {
+        "label": "Starting price",
+        "value": "Sold Out",
+        "note": "All listed plot categories shown as SOLD OUT."
+      },
+      {
+        "label": "Possession",
+        "value": "Jul 2025 onwards",
+        "note": "Verify phase-wise timeline and agreement terms."
+      },
+      {
+        "label": "RERA",
+        "value": "Verify with advisor",
+        "note": "Check phase-wise RERA details before booking."
+      }
+    ],
+    "floorPlans": [
+      {
+        "title": "30x40 Plot",
+        "configuration": "30x40 Plot",
+        "areaSqft": 1200,
+        "brochureUrl": ""
+      },
+      {
+        "title": "Garden Plots",
+        "configuration": "Garden Plots",
+        "areaSqft": 1500,
+        "brochureUrl": ""
+      },
+      {
+        "title": "Garden Plots",
+        "configuration": "Garden Plots",
+        "areaSqft": 1501,
+        "brochureUrl": ""
+      },
+      {
+        "title": "Garden Plots",
+        "configuration": "Garden Plots",
+        "areaSqft": 2401,
+        "brochureUrl": ""
+      },
+      {
+        "title": "40x60 Plot",
+        "configuration": "40x60 Plot",
+        "areaSqft": 2400,
+        "brochureUrl": ""
+      }
+    ],
+    "paymentPlan": [
+      {
+        "label": "Starting price",
+        "value": "Sold Out",
+        "note": "Confirm inclusions with current price sheet."
+      },
+      {
+        "label": "Extras",
+        "value": "As applicable",
+        "note": "Stamp duty, registration and floor-rise may vary."
+      },
+      {
+        "label": "Possession",
+        "value": "Jul 2025 onwards",
+        "note": "Verify phase and tower-specific handover date."
+      }
+    ],
+    "leadMagnets": [
+      {
+        "title": "Get current price sheet",
+        "description": "Receive latest availability and unit-wise pricing for Brigade Oasis Phase 3.",
+        "cta": "Send price sheet",
+        "type": "price-sheet"
+      },
+      {
+        "title": "Request brochure",
+        "description": "Get brochure/master-plan details and an advisor summary.",
+        "cta": "Send brochure",
+        "type": "brochure"
+      },
+      {
+        "title": "Plan a site visit",
+        "description": "Pick a visit window and questions to verify on-site.",
+        "cta": "Plan visit",
+        "type": "site-visit"
+      }
+    ],
+    "visitWindows": [
+      "Today evening",
+      "Tomorrow morning",
+      "Weekend guided visit"
+    ],
+    "priceHistoryNote": "Price and availability should be verified against current inventory, floor rise, phase, PLC, GST and registration charges.",
+    "searchText": "brigade oasis phase 3 brigade group devanahalli, doddaballapura road devanahalli / doddaballapura road 1500-2400 sq.ft in configuration; price table also lists 1200 sq.ft / 30x40 gym, clubhouse, swimming pool, indoor games room, banquet hall, jogging track, sports courts, kids play area, urban gardens. gymnasium clubhouse swimming pool indoor games room banquet hall jogging track sports courts kids play area urban gardens devanahalli doddaballapura road plot"
+  }
+]

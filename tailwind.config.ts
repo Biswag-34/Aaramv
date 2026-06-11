@@ -6,28 +6,32 @@ const config: Config = {
     extend: {
       colors: {
         estate: {
-          ink: '#08111f',
-          navy: '#101c2f',
-          charcoal: '#1e242b',
-          slate: '#5e6673',
-          mist: '#f4f1ec',
-          pearl: '#fbfaf7',
-          ivory: '#fffdf8',
-          bronze: '#b98950',
-          gold: '#d6b36a',
-          copper: '#a7653d',
-          sage: '#8b9b7f',
+          ink: '#06233A',
+          navy: '#083754',
+          charcoal: '#243342',
+          slate: '#5E7182',
+          mist: '#EAF8F4',
+          pearl: '#FCFFF9',
+          ivory: '#F7FBF2',
+          bronze: '#159A9C',
+          gold: '#F7C75F',
+          copper: '#FF8A5B',
+          sage: '#7AC7A9',
+          blush: '#FFE1D2',
+          sky: '#D9F4FF',
         },
       },
       boxShadow: {
-        premium: '0 30px 90px rgba(8, 17, 31, 0.16)',
-        glow: '0 18px 60px rgba(214, 179, 106, 0.24)',
+        premium: '0 26px 76px rgba(6, 35, 58, 0.14)',
+        glow: '0 18px 50px rgba(247, 199, 95, 0.28)',
       },
       backgroundImage: {
         'estate-grid':
-          'linear-gradient(rgba(185,137,80,0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(185,137,80,0.08) 1px, transparent 1px)',
+          'linear-gradient(rgba(21,154,156,0.09) 1px, transparent 1px), linear-gradient(90deg, rgba(21,154,156,0.09) 1px, transparent 1px)',
         'hero-sheen':
-          'radial-gradient(circle at 15% 10%, rgba(214,179,106,0.28), transparent 30%), radial-gradient(circle at 85% 0%, rgba(139,155,127,0.2), transparent 28%), linear-gradient(135deg, #08111f 0%, #101c2f 52%, #1e242b 100%)',
+          'radial-gradient(circle at 12% 6%, rgba(247,199,95,0.28), transparent 28%), radial-gradient(circle at 86% 8%, rgba(122,199,169,0.20), transparent 25%), linear-gradient(135deg, #06233A 0%, #083754 55%, #0B5D72 100%)',
+        'brand-paper':
+          'radial-gradient(circle at 12% 8%, rgba(217,244,255,0.58), transparent 28%), radial-gradient(circle at 88% 4%, rgba(255,225,210,0.52), transparent 24%), linear-gradient(180deg, #FCFFF9 0%, #EAF8F4 100%)',
       },
       fontFamily: {
         display: ['var(--font-display)', 'serif'],

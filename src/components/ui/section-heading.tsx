@@ -16,11 +16,11 @@ export function SectionHeading({
       {eyebrow ? (
         <p className="text-xs font-bold uppercase tracking-[0.28em] text-estate-bronze">{eyebrow}</p>
       ) : null}
-      <h2 className="mt-3 font-display text-3xl font-semibold leading-tight text-estate-ink sm:text-4xl lg:text-5xl">
+      <h2 className="mt-2 font-display text-[2rem] font-semibold leading-[1.02] text-estate-ink sm:mt-3 sm:text-4xl lg:text-5xl">
         {title}
       </h2>
       {description ? (
-        <p className="mt-4 text-base leading-7 text-estate-slate sm:text-lg">{description}</p>
+        <p className="mt-3 text-sm leading-6 text-estate-slate sm:mt-4 sm:text-lg sm:leading-7">{description}</p>
       ) : null}
     </div>
   );

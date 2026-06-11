@@ -1,10 +1,10 @@
 import type { Metadata } from 'next';
 
 export const siteConfig = {
-  name: 'Aaramv',
-  tagline: 'Premium property discovery for modern India',
+  name: 'Aaramv Reality',
+  tagline: 'Trusted Homes. Transparent Choices.',
   description:
-    'Aaramv helps buyers, renters, and investors discover verified Indian real estate with advisory-led support, site visits, and transparent property guidance.',
+    'Aaramv Reality helps Bangalore buyers and investors choose verified properties with trusted advisory, transparent guidance, and site visit support.',
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000',
   ogImage:
     'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80',
@@ -73,7 +73,7 @@ export const defaultSeo: Metadata = {
         url: siteConfig.ogImage,
         width: 1200,
         height: 630,
-        alt: `${siteConfig.name} real estate advisory platform`,
+        alt: `${siteConfig.name} Bangalore real estate advisory platform`,
       },
     ],
   },

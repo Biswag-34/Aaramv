@@ -7,10 +7,10 @@ import { CtaBand } from '@/components/sections/cta-band';
 import { breadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 
 export const metadata = createPageMetadata({
-  title: 'About Aaramv',
-  description: 'Learn about Aaramv, a premium Indian real estate discovery and advisory platform.',
+  title: 'About Aaramv Reality',
+  description: 'Learn about Aaramv Reality, a Bangalore real estate advisory brand built on trust and transparent guidance.',
   path: '/about',
-  keywords: ['real estate advisory India', 'Aaramv about', 'property advisory platform'],
+  keywords: ['real estate advisory India', 'Aaramv Reality about', 'property advisory platform'],
 });
 
 const values = [
@@ -20,9 +20,9 @@ const values = [
 ];
 
 const timeline = [
-  ['2026', 'Aaramv begins with a premium discovery experience for serious property decisions.'],
-  ['Now', 'Curated inventory, enquiry flows, search suggestions, and advisory-led lead capture.'],
-  ['Next', 'Deeper market pages, admin workflows, and analytics-ready conversion tracking.'],
+  ['Discover', 'Understand budget, preferred corridor, asset type, and decision timeline.'],
+  ['Compare', 'Shortlist projects by location, ticket size, developer context, and visit readiness.'],
+  ['Visit', 'Plan site visits with the right questions around pricing, availability, RERA, and payment terms.'],
 ];
 
 export default function AboutPage() {
@@ -34,38 +34,37 @@ export default function AboutPage() {
           { name: 'About', path: '/about' },
         ])}
       />
-      <section className="bg-hero-sheen py-20 text-white">
+      <section className="bg-hero-sheen py-10 text-white sm:py-20">
         <Container>
-          <p className="text-xs font-bold uppercase tracking-[0.32em] text-estate-gold">About Aaramv</p>
-          <h1 className="mt-5 max-w-4xl font-display text-5xl font-semibold leading-tight sm:text-6xl">
-            A premium advisory layer for Indian property decisions.
+          <p className="text-xs font-bold uppercase tracking-[0.32em] text-estate-gold">About Aaramv Reality</p>
+          <h1 className="mt-3 max-w-4xl font-display text-[2.6rem] font-semibold leading-[1] sm:mt-5 sm:text-6xl">
+            Bangalore’s trusted property advisory partner.
           </h1>
-          <p className="mt-5 max-w-2xl text-base leading-8 text-white/70">
-            Aaramv is shaped for visitors who want verified information, calmer discovery, and help
-            moving from interest to site visit with confidence.
+          <p className="mt-4 max-w-2xl text-sm leading-6 text-white/70 sm:mt-5 sm:text-base sm:leading-8">
+            We help buyers and investors choose verified projects with clarity, credibility, and care.
           </p>
         </Container>
       </section>
 
-      <section className="py-16 sm:py-24">
+      <section className="py-8 sm:py-20">
         <Container>
           <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
             <SectionHeading
               eyebrow="Our story"
-              title="Less portal fatigue. More guided discovery."
-              description="The business is positioned as a trust-led real estate partner for buyers, renters, and investors. The website experience is built to convert high-intent visitors without making the interface feel noisy or transactional."
+              title="Less noise. Better decisions."
+              description="Aaramv Reality is built for people who want verified builder projects, clear tradeoffs, and experienced guidance before visiting sites."
             />
-            <div className="rounded-[2rem] bg-estate-ink p-8 text-white shadow-premium">
+            <div className="rounded-[1.5rem] bg-estate-ink p-5 text-white shadow-premium sm:rounded-[2rem] sm:p-8">
               <p className="font-display text-4xl font-semibold">Motto</p>
-              <p className="mt-5 text-2xl leading-9 text-white/75">
-                Find the right property with calm evidence, local context, and clear next steps.
+              <p className="mt-4 text-xl leading-7 text-white/75 sm:mt-5 sm:text-2xl sm:leading-9">
+                Trusted homes. Transparent choices.
               </p>
             </div>
           </div>
         </Container>
       </section>
 
-      <section className="bg-estate-ivory py-16 sm:py-24">
+      <section className="bg-estate-ivory py-8 sm:py-20">
         <Container>
           <SectionHeading eyebrow="Values" title="Reliable enough for serious property decisions." />
           <div className="mt-10 grid gap-5 md:grid-cols-3">
@@ -83,12 +82,12 @@ export default function AboutPage() {
         </Container>
       </section>
 
-      <section className="py-16 sm:py-24">
+      <section className="py-8 sm:py-20">
         <Container>
           <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
             <div>
               <BarChart3 className="text-estate-bronze" size={32} aria-hidden="true" />
-              <h2 className="mt-4 font-display text-4xl font-semibold text-estate-ink">Current build timeline</h2>
+              <h2 className="mt-4 font-display text-4xl font-semibold text-estate-ink">Advisory workflow</h2>
             </div>
             <div className="grid gap-4">
               {timeline.map(([label, copy]) => (
@@ -101,7 +100,7 @@ export default function AboutPage() {
           </div>
           <div className="mt-10">
             <ButtonLink href="/contact" variant="primary">
-              Contact Aaramv
+              Contact Aaramv Reality
             </ButtonLink>
           </div>
         </Container>

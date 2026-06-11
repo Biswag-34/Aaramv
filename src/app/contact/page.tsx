@@ -76,7 +76,7 @@ export default function ContactPage() {
               <SectionHeading
                 eyebrow="Requirement form"
                 title="Tell us what would make a property worth visiting."
-                description="This form saves enquiries to MongoDB through the Lead API with sourcePage and ctaType tracking once MONGODB_URI is configured."
+                description="Share your goal once and our follow-up can focus on the right budget band, locality, and property type."
               />
               <div className="mt-8 grid gap-4 sm:grid-cols-2">
                 {contactCards.map((card) => {
@@ -113,10 +113,10 @@ export default function ContactPage() {
       <section className="bg-estate-ivory py-16">
         <Container>
           <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
-            <SectionHeading eyebrow="Map" title="Office area placeholder." description="A map embed can be added later with a free or paid provider after business location is finalized." />
+            <SectionHeading eyebrow="Bangalore coverage" title="CP support across key growth corridors." description="Aaramv focuses on practical Bangalore property decisions across IT corridors, established family markets, airport-side growth zones, and premium central neighbourhoods." />
             <div className="min-h-80 rounded-[2rem] border border-estate-ink/10 bg-estate-grid bg-[length:42px_42px] p-6">
               <div className="flex h-full min-h-64 items-center justify-center rounded-[1.5rem] bg-white/75 text-center font-display text-3xl font-semibold text-estate-ink">
-                Bengaluru office map placeholder
+                Whitefield / Sarjapur / Hebbal / JP Nagar / HSR / Yelahanka
               </div>
             </div>
           </div>

@@ -1,6 +1,5 @@
 import type { ReactNode } from 'react';
-import { ExitIntentModal } from '@/components/forms/exit-intent-modal';
-import { FloatingLeadActions } from '@/components/forms/floating-lead-actions';
+import { MobileLeadDock } from '@/components/forms/mobile-lead-dock';
 import { Footer } from '@/components/layout/footer';
 import { Navbar } from '@/components/layout/navbar';
 
@@ -13,8 +12,7 @@ export function SiteShell({ children }: SiteShellProps) {
     <>
       <Navbar />
       {children}
-      <FloatingLeadActions />
-      <ExitIntentModal />
+      <MobileLeadDock />
       <Footer />
     </>
   );

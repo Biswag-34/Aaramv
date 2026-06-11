@@ -4,9 +4,9 @@ import { breadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 
 export const metadata = createPageMetadata({
   title: 'Privacy Policy',
-  description: 'Aaramv privacy policy for real estate lead generation and property enquiry workflows.',
+  description: 'Aaramv Reality privacy policy for property enquiries and advisory communication.',
   path: '/privacy-policy',
-  keywords: ['Aaramv privacy policy', 'real estate privacy policy India'],
+  keywords: ['Aaramv Reality privacy policy', 'real estate privacy policy India'],
 });
 
 const sections = [
@@ -31,7 +31,7 @@ export default function PrivacyPolicyPage() {
         <p className="text-xs font-bold uppercase tracking-[0.32em] text-estate-bronze">Legal</p>
         <h1 className="mt-4 font-display text-5xl font-semibold text-estate-ink">Privacy Policy</h1>
         <p className="mt-5 text-sm leading-7 text-estate-slate">
-          This policy explains how Aaramv handles enquiry and property preference information. It
+          This policy explains how Aaramv Reality handles enquiry and property preference information. It
           should be reviewed by counsel before a production launch.
         </p>
         <div className="mt-10 grid gap-5">
